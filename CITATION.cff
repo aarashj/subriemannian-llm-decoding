@@ -7,7 +7,8 @@ authors:
     given-names: Arash
     email: arash.jakfar@gmail.com
 license: MIT
-version: "0.1.0"
+doi: 10.5281/zenodo.24797744
+version: "0.1.1"
 date-released: "2026-12-03"
 repository-code: "https://github.com/aarashj/subriemannian-llm-decoding"
 url: "https://github.com/aarashj/subriemannian-llm-decoding"
