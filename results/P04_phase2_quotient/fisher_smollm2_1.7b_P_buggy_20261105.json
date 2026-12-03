@@ -1,0 +1,17 @@
+{
+  "generated_at_utc": "2026-11-05T09:39:38.934673+00:00",
+  "script": "scripts/p04_crossmodel_fisher.py",
+  "slug": "smollm2_1.7b",
+  "n_points": 100,
+  "d": 2048,
+  "r_eff": {
+    "mean": 1.0000000008939909,
+    "median": 1.000000000825448,
+    "p90": 1.000000001411702
+  },
+  "lam1": {
+    "mean": 8424490615.057647,
+    "median": 8509689447.814131
+  },
+  "elapsed_sec": 68.3
+}

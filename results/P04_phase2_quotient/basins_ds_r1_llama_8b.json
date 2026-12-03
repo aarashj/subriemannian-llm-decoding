@@ -1,0 +1,23 @@
+{
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+  "slug": "ds_r1_llama_8b",
+  "revision": "6a6f4aa4197940add57724a7707d069478df56b1",
+  "generated_at_utc": "2026-11-04T23:56:17.150930+00:00",
+  "elapsed_sec": 444.3,
+  "T50": {
+    "n_basins": 5304,
+    "largest_basin": 15,
+    "share_singletons": 0.9975490196078431,
+    "human_same_basin": 0.000726480203414457,
+    "random_same_basin": 0.0,
+    "ratio": null
+  },
+  "last": {
+    "n_basins": 1606,
+    "largest_basin": 275,
+    "share_singletons": 0.6986301369863014,
+    "human_same_basin": 0.01888848528877588,
+    "random_same_basin": 0.010881849914485462,
+    "ratio": 1.7357788829298522
+  }
+}

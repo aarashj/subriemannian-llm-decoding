@@ -1,0 +1,4 @@
+docs/preregistration/*.md -text
+results/P04_phase1_content_quotient/*.json -text
+results/P04_phase2_quotient/*.json -text
+**/SHA256SUMS text eol=lf

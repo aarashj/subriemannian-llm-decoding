@@ -1,0 +1,18 @@
+{
+  "generated_at_utc": "2026-11-05T09:57:37.618916+00:00",
+  "script": "scripts/p04_crossmodel_fisher.py",
+  "projector": "P = I - hh^T with ||h|| = 1 (unit tangent projection; pre-fix outputs with radial-amplified P are suffixed _P_buggy_20261105)",
+  "slug": "ds_r1_llama_8b",
+  "n_points": 100,
+  "d": 4096,
+  "r_eff": {
+    "mean": 9.72869237228687,
+    "median": 9.815561943034712,
+    "p90": 14.404069564043478
+  },
+  "lam1": {
+    "mean": 0.12144281432129214,
+    "median": 0.11349950309760473
+  },
+  "elapsed_sec": 148.4
+}

@@ -1,0 +1,519 @@
+{
+  "generated_at_utc": "2026-11-06T14:29:33.422071+00:00",
+  "script": "scripts/p04_zero_cost_observables.py",
+  "spec": "Argon apriori theory v2.0 (L8-L15): closed-form predictions from (h, p, W_U) alone vs measured values (O1 bracket torsion, O2 vortex index, O3 local Hodge ratio, O4 dual-branching doses, O5 ensemble rank inflation, O6 two-zone overshoot fraction, O7 vortex-entropy association)",
+  "rows": {
+    "qwen2.5_0.5b": {
+      "cos_v3_analytic_vs_svd_median": 0.9293502073352752,
+      "kappa23_median": 1.9673618929725882,
+      "r2_loc_mean": 0.5283509345465845,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.985,
+        0.945,
+        0.865,
+        0.82
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 20.71,
+        "r_eff_ensemble_trace_normalized": 20.5,
+        "mean_r_eff_pointwise": 10.82,
+        "ratio": 1.91,
+        "ratio_trace_normalized": 1.89,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 0.8846153846153846,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.037037037037037035,
+        "median_lambda_top": 6.17313878326342,
+        "median_lambda_bottom": 0.6831501374551587,
+        "n_top": 52,
+        "n_bottom": 54
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 3.1431210937760636,
+        "mean_H_bottom85": 3.0039637080531754,
+        "entropy_barrier": 0.13915738572288827,
+        "mean_M_eff_top15_vortex": 12.042227546534182,
+        "mean_M_eff_bottom85": 9.915690087177039,
+        "kappa23_p85": 5.528,
+        "n_vortex": 30
+      },
+      "measured_tau_rel": 0.52,
+      "measured_r2_hodge": 0.8463
+    },
+    "qwen2.5_1.5b": {
+      "cos_v3_analytic_vs_svd_median": 0.9188679883754729,
+      "kappa23_median": 2.1898309736324064,
+      "r2_loc_mean": 0.5436506443552576,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.995,
+        0.96,
+        0.945,
+        0.9
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 21.37,
+        "r_eff_ensemble_trace_normalized": 20.91,
+        "mean_r_eff_pointwise": 10.71,
+        "ratio": 1.99,
+        "ratio_trace_normalized": 1.95,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 0.967741935483871,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.22,
+        "median_lambda_top": 6.183245847853279,
+        "median_lambda_bottom": 0.7289351921570821,
+        "n_top": 62,
+        "n_bottom": 50
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 3.0416803637187084,
+        "mean_H_bottom85": 2.862370028993811,
+        "entropy_barrier": 0.1793103347248972,
+        "mean_M_eff_top15_vortex": 10.963611970853844,
+        "mean_M_eff_bottom85": 8.695835956983354,
+        "kappa23_p85": 4.401,
+        "n_vortex": 30
+      },
+      "measured_tau_rel": 0.522,
+      "measured_r2_hodge": 0.8338
+    },
+    "qwen2.5_3b": {
+      "cos_v3_analytic_vs_svd_median": 0.9077223466137254,
+      "kappa23_median": 2.0743485447532386,
+      "r2_loc_mean": 0.4812689129177592,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.945,
+        0.95,
+        0.92,
+        0.905
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 24.56,
+        "r_eff_ensemble_trace_normalized": 23.25,
+        "mean_r_eff_pointwise": 11.49,
+        "ratio": 2.14,
+        "ratio_trace_normalized": 2.02,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 0.9508196721311475,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.16981132075471697,
+        "median_lambda_top": 8.326395968988923,
+        "median_lambda_bottom": 0.5976115448023284,
+        "n_top": 61,
+        "n_bottom": 53
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 3.1050765007735355,
+        "mean_H_bottom85": 2.9630896582388386,
+        "entropy_barrier": 0.14198684253469684,
+        "mean_M_eff_top15_vortex": 12.540754094441972,
+        "mean_M_eff_bottom85": 10.70227889931724,
+        "kappa23_p85": 5.076,
+        "n_vortex": 30
+      },
+      "measured_tau_rel": 0.51,
+      "measured_r2_hodge": 0.8255
+    },
+    "glm_edge_1.5b": {
+      "cos_v3_analytic_vs_svd_median": 0.9880490064857388,
+      "kappa23_median": 2.7328601526320355,
+      "r2_loc_mean": 0.5862990473944325,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.84,
+        0.75,
+        0.69,
+        0.63
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 124.78,
+        "r_eff_ensemble_trace_normalized": 150.63,
+        "mean_r_eff_pointwise": 12.77,
+        "ratio": 9.77,
+        "ratio_trace_normalized": 11.79,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 1.0,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.09803921568627451,
+        "median_lambda_top": 6.4732186469607855,
+        "median_lambda_bottom": 0.5240242855420627,
+        "n_top": 64,
+        "n_bottom": 51
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 3.8375784078703457,
+        "mean_H_bottom85": 1.9353409503254624,
+        "entropy_barrier": 1.9022374575448833,
+        "mean_M_eff_top15_vortex": 36.13980481851709,
+        "mean_M_eff_bottom85": 6.756199140598257,
+        "kappa23_p85": 18.416,
+        "n_vortex": 55
+      },
+      "measured_tau_rel": 0.539,
+      "measured_r2_hodge": 0.6874
+    },
+    "tinyllama_1.1b": {
+      "cos_v3_analytic_vs_svd_median": 0.9311851938821898,
+      "kappa23_median": 2.169622727820435,
+      "r2_loc_mean": 0.6939328512743593,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.565,
+        0.39,
+        0.26,
+        0.185
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 20.89,
+        "r_eff_ensemble_trace_normalized": 19.7,
+        "mean_r_eff_pointwise": 10.56,
+        "ratio": 1.98,
+        "ratio_trace_normalized": 1.87,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 0.92,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.0,
+        "median_lambda_top": 2.808652244432296,
+        "median_lambda_bottom": 0.27862705665952225,
+        "n_top": 50,
+        "n_bottom": 50
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 3.145261114100362,
+        "mean_H_bottom85": 2.80923877946431,
+        "entropy_barrier": 0.336022334636052,
+        "mean_M_eff_top15_vortex": 14.494017179940977,
+        "mean_M_eff_bottom85": 9.459329991869321,
+        "kappa23_p85": 5.353,
+        "n_vortex": 30
+      },
+      "measured_tau_rel": 0.569,
+      "measured_r2_hodge": 0.8935
+    },
+    "ds_r1_llama_8b": {
+      "cos_v3_analytic_vs_svd_median": 0.9232198158547688,
+      "kappa23_median": 2.108733541577804,
+      "r2_loc_mean": 0.49610722204833224,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.915,
+        0.805,
+        0.71,
+        0.62
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 21.78,
+        "r_eff_ensemble_trace_normalized": 21.54,
+        "mean_r_eff_pointwise": 9.36,
+        "ratio": 2.33,
+        "ratio_trace_normalized": 2.3,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 0.8269230769230769,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.0784313725490196,
+        "median_lambda_top": 4.500187557834732,
+        "median_lambda_bottom": 0.6470112176536577,
+        "n_top": 52,
+        "n_bottom": 51
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 3.0047520840769555,
+        "mean_H_bottom85": 2.7773512601691963,
+        "entropy_barrier": 0.22740082390775918,
+        "mean_M_eff_top15_vortex": 11.593388919626054,
+        "mean_M_eff_bottom85": 9.26461161261237,
+        "kappa23_p85": 5.397,
+        "n_vortex": 30
+      },
+      "measured_tau_rel": 0.534,
+      "measured_r2_hodge": 0.8407
+    },
+    "smollm2_1.7b": {
+      "cos_v3_analytic_vs_svd_median": 0.8578275911685174,
+      "kappa23_median": 1.3184115420326452,
+      "r2_loc_mean": 0.6894450028642134,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.99,
+        0.98,
+        0.975,
+        0.95
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 7.95,
+        "r_eff_ensemble_trace_normalized": 7.71,
+        "mean_r_eff_pointwise": 5.78,
+        "ratio": 1.38,
+        "ratio_trace_normalized": 1.33,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 1.0,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.7,
+        "median_lambda_top": 12.643150802397587,
+        "median_lambda_bottom": 1.187286023949346,
+        "n_top": 51,
+        "n_bottom": 50
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 2.345446141040958,
+        "mean_H_bottom85": 2.3414998306009327,
+        "entropy_barrier": 0.003946310440025247,
+        "mean_M_eff_top15_vortex": 5.043302484105154,
+        "mean_M_eff_bottom85": 5.0795318620138525,
+        "kappa23_p85": 3.512,
+        "n_vortex": 30
+      },
+      "measured_tau_rel": 0.678,
+      "measured_r2_hodge": 0.9384
+    },
+    "opt_1.3b": {
+      "cos_v3_analytic_vs_svd_median": 0.9412791085412358,
+      "kappa23_median": 1.1846469090047762,
+      "r2_loc_mean": 0.7072636648687535,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.7,
+        0.315,
+        0.12,
+        0.045
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 8.4,
+        "r_eff_ensemble_trace_normalized": 8.21,
+        "mean_r_eff_pointwise": 5.7,
+        "ratio": 1.48,
+        "ratio_trace_normalized": 1.44,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 0.9607843137254902,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.0,
+        "median_lambda_top": 4.342719366539779,
+        "median_lambda_bottom": 0.42984552930558784,
+        "n_top": 51,
+        "n_bottom": 54
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 2.566050739096583,
+        "mean_H_bottom85": 2.448690954518564,
+        "entropy_barrier": 0.11735978457801943,
+        "mean_M_eff_top15_vortex": 6.672889406644056,
+        "mean_M_eff_bottom85": 6.038760016273505,
+        "kappa23_p85": 3.102,
+        "n_vortex": 30
+      },
+      "measured_tau_rel": 0.619,
+      "measured_r2_hodge": 0.917
+    },
+    "mistral_7b": {
+      "cos_v3_analytic_vs_svd_median": 0.9296221835177714,
+      "kappa23_median": 1.1822957145656252,
+      "r2_loc_mean": 0.7123295379981286,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.59,
+        0.23,
+        0.13,
+        0.07
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 8.09,
+        "r_eff_ensemble_trace_normalized": 7.46,
+        "mean_r_eff_pointwise": 5.46,
+        "ratio": 1.48,
+        "ratio_trace_normalized": 1.37,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 0.96,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.0,
+        "median_lambda_top": 3.0629793561435976,
+        "median_lambda_bottom": 0.3554809445132178,
+        "n_top": 50,
+        "n_bottom": 51
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 2.45114970939577,
+        "mean_H_bottom85": 2.079457178262899,
+        "entropy_barrier": 0.37169253113287093,
+        "mean_M_eff_top15_vortex": 6.460082530272175,
+        "mean_M_eff_bottom85": 4.053239906178359,
+        "kappa23_p85": 3.426,
+        "n_vortex": 30
+      },
+      "measured_tau_rel": 0.661,
+      "measured_r2_hodge": 0.9389
+    },
+    "pythia_1.4b": {
+      "cos_v3_analytic_vs_svd_median": 0.9006924287654494,
+      "kappa23_median": 1.254294101913214,
+      "r2_loc_mean": 0.7367821780337028,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.77,
+        0.5,
+        0.23,
+        0.14
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 8.0,
+        "r_eff_ensemble_trace_normalized": 7.84,
+        "mean_r_eff_pointwise": 5.67,
+        "ratio": 1.41,
+        "ratio_trace_normalized": 1.38,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 1.0,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.0,
+        "median_lambda_top": 3.1315283885590133,
+        "median_lambda_bottom": 0.5296655337038542,
+        "n_top": 55,
+        "n_bottom": 51
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 2.619834744229687,
+        "mean_H_bottom85": 2.427636965021744,
+        "entropy_barrier": 0.19219777920794323,
+        "mean_M_eff_top15_vortex": 6.749702004957158,
+        "mean_M_eff_bottom85": 5.360488561830682,
+        "kappa23_p85": 3.715,
+        "n_vortex": 30
+      },
+      "measured_tau_rel": 0.689,
+      "measured_r2_hodge": 0.9385
+    },
+    "gpt2_medium": {
+      "cos_v3_analytic_vs_svd_median": 0.921817064590555,
+      "kappa23_median": 1.9010640090195658,
+      "r2_loc_mean": 0.671748808554484,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.975,
+        0.935,
+        0.87,
+        0.875
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 16.93,
+        "r_eff_ensemble_trace_normalized": 15.62,
+        "mean_r_eff_pointwise": 8.36,
+        "ratio": 2.02,
+        "ratio_trace_normalized": 1.87,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 0.9433962264150944,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.47058823529411764,
+        "median_lambda_top": 10.48195109693304,
+        "median_lambda_bottom": 0.9358885215524461,
+        "n_top": 53,
+        "n_bottom": 51
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 2.4367282849762395,
+        "mean_H_bottom85": 2.4636907685813387,
+        "entropy_barrier": -0.02696248360509923,
+        "mean_M_eff_top15_vortex": 5.571033146649145,
+        "mean_M_eff_bottom85": 5.876372982173949,
+        "kappa23_p85": 4.527,
+        "n_vortex": 30
+      },
+      "measured_tau_rel": 0.6,
+      "measured_r2_hodge": 0.9239
+    },
+    "minicpm5_2b": {
+      "cos_v3_analytic_vs_svd_median": 0.8902331993447435,
+      "kappa23_median": 2.262379350810167,
+      "r2_loc_mean": 0.5326499548917208,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.99,
+        0.965,
+        0.93,
+        0.895
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 23.04,
+        "r_eff_ensemble_trace_normalized": 22.3,
+        "mean_r_eff_pointwise": 12.08,
+        "ratio": 1.91,
+        "ratio_trace_normalized": 1.85,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 0.9803921568627451,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.28,
+        "median_lambda_top": 7.736936055658895,
+        "median_lambda_bottom": 0.7501573719304226,
+        "n_top": 51,
+        "n_bottom": 50
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 3.13825936626159,
+        "mean_H_bottom85": 2.919703113885596,
+        "entropy_barrier": 0.2185562523759943,
+        "mean_M_eff_top15_vortex": 12.624396937985692,
+        "mean_M_eff_bottom85": 9.249058290804227,
+        "kappa23_p85": 4.751,
+        "n_vortex": 30
+      },
+      "measured_tau_rel": 0.554,
+      "measured_r2_hodge": 0.8513
+    },
+    "olmoe_1b_7b": {
+      "cos_v3_analytic_vs_svd_median": 0.783286238155545,
+      "kappa23_median": 1.334767179642419,
+      "r2_loc_mean": 0.7753083980066867,
+      "hit_pred_k2_to_k5_at_alpha_0.02": [
+        0.46,
+        0.13,
+        0.05,
+        0.015
+      ],
+      "ensemble_rank_inflation": {
+        "r_eff_ensemble": 7.26,
+        "r_eff_ensemble_trace_normalized": 6.94,
+        "mean_r_eff_pointwise": 5.22,
+        "ratio": 1.39,
+        "ratio_trace_normalized": 1.33,
+        "n_points": 200
+      },
+      "overshoot_frac_boundary_vs_interior": {
+        "alpha": 0.02,
+        "frac_lambda_gt_1_top_rho21_quartile": 0.84,
+        "frac_lambda_gt_1_bottom_rho21_quartile": 0.0,
+        "median_lambda_top": 1.7924387154651513,
+        "median_lambda_bottom": 0.27486160368739176,
+        "n_top": 50,
+        "n_bottom": 51
+      },
+      "vortex_15pct_entropy_jump": {
+        "mean_H_top15_vortex": 2.3581175205859926,
+        "mean_H_bottom85": 2.2467329697583343,
+        "entropy_barrier": 0.1113845508276583,
+        "mean_M_eff_top15_vortex": 4.905031261251413,
+        "mean_M_eff_bottom85": 4.461200479994998,
+        "kappa23_p85": 3.075,
+        "n_vortex": 30
+      },
+      "measured_tau_rel": null,
+      "measured_r2_hodge": null
+    }
+  },
+  "measured_dual_hits_at_alpha_0.02": {
+    "minicpm5_2b": 0.777,
+    "qwen2.5_1.5b": 0.814
+  },
+  "elapsed_sec": 348.1
+}

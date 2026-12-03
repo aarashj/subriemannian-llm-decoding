@@ -1,0 +1,21 @@
+{
+  "run": "p04_phase2_basins",
+  "estimates": [
+    {
+      "id": "time_gen",
+      "quantity": "greedy T=50 for 5344 prompts, 2 GPUs (s)",
+      "derivation": "n*(L+50)*2*P/(eta*2*23.7e12), P=2.5e9, eta~0.15",
+      "expected": 600.0,
+      "band_low": 120.0,
+      "band_high": 1800.0
+    },
+    {
+      "id": "mem_model",
+      "quantity": "2B bf16 replica VRAM (GB)",
+      "derivation": "2.5e9*2 B + activations",
+      "expected": 8.0,
+      "band_low": 5.0,
+      "band_high": 16.0
+    }
+  ]
+}

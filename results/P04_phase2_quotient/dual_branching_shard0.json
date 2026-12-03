@@ -1,0 +1,51 @@
+{
+  "generated_at_utc": "2026-11-05T16:33:03.048410+00:00",
+  "script": "scripts/p04_dual_branching.py",
+  "spec": "Argon Nachtrag 3, Anwendung A: dual/deflated active branching in H_r (r=6, K=5)",
+  "model": "openbmb/MiniCPM5-2B",
+  "revision": "f97400052a43d642bbc6e9975e2397e3ae6a6b52",
+  "n_prompts": 200,
+  "alphas": [
+    0.01,
+    0.02
+  ],
+  "results": {
+    "0.01": {
+      "alpha": 0.01,
+      "naive_active_pos_flip": 0.475,
+      "naive_v3_pos_flip": 0.055,
+      "naive_local_md_flip": 0.36,
+      "dual_k2_flip": 0.53,
+      "dual_k2_target_hit": 0.545,
+      "dual_k3_flip": 0.255,
+      "dual_k3_target_hit": 0.25,
+      "dual_k4_flip": 0.125,
+      "dual_k4_target_hit": 0.12,
+      "dual_k5_flip": 0.07,
+      "dual_k5_target_hit": 0.065,
+      "dual_distinct_mean": 1.915,
+      "naive_distinct_mean": 1.635,
+      "dual_frac_ge3": 0.26,
+      "naive_frac_ge3": 0.11
+    },
+    "0.02": {
+      "alpha": 0.02,
+      "naive_active_pos_flip": 0.845,
+      "naive_v3_pos_flip": 0.215,
+      "naive_local_md_flip": 0.89,
+      "dual_k2_flip": 0.9,
+      "dual_k2_target_hit": 0.915,
+      "dual_k3_flip": 0.76,
+      "dual_k3_target_hit": 0.755,
+      "dual_k4_flip": 0.64,
+      "dual_k4_target_hit": 0.63,
+      "dual_k5_flip": 0.495,
+      "dual_k5_target_hit": 0.47,
+      "dual_distinct_mean": 3.38,
+      "naive_distinct_mean": 2.25,
+      "dual_frac_ge3": 0.825,
+      "naive_frac_ge3": 0.335
+    }
+  },
+  "elapsed_sec": 138.3
+}

@@ -1,0 +1,23 @@
+{
+  "model": "openai-community/gpt2-medium",
+  "slug": "gpt2_medium",
+  "revision": "6dcaa7a952f72f9298047fd5137cd6e4f05f41da",
+  "generated_at_utc": "2026-11-05T00:06:44.074282+00:00",
+  "elapsed_sec": 205.2,
+  "T50": {
+    "n_basins": 5310,
+    "largest_basin": 8,
+    "share_singletons": 0.9971751412429378,
+    "human_same_basin": 0.001452960406828914,
+    "random_same_basin": 0.0,
+    "ratio": null
+  },
+  "last": {
+    "n_basins": 1493,
+    "largest_basin": 265,
+    "share_singletons": 0.695914266577361,
+    "human_same_basin": 0.023247366509262624,
+    "random_same_basin": 0.012822179770560995,
+    "ratio": 1.8130588499965719
+  }
+}

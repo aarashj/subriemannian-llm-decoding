@@ -1,0 +1,23 @@
+{
+  "model": "EleutherAI/pythia-1.4b",
+  "slug": "pythia_1.4b",
+  "revision": "fedc38a16eea3bd36a96b906d78d11d2ce18ed79",
+  "generated_at_utc": "2026-11-05T00:18:17.586493+00:00",
+  "elapsed_sec": 220.9,
+  "T50": {
+    "n_basins": 5320,
+    "largest_basin": 10,
+    "share_singletons": 0.9979323308270677,
+    "human_same_basin": 0.000726480203414457,
+    "random_same_basin": 1.0001700289049139e-05,
+    "ratio": 72.63567017798765
+  },
+  "last": {
+    "n_basins": 1447,
+    "largest_basin": 507,
+    "share_singletons": 0.7062888735314443,
+    "human_same_basin": 0.04031965128950236,
+    "random_same_basin": 0.019563325765380113,
+    "ratio": 2.0609814390993426
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "topology_minicpm": {
+    "n_classes": 7384,
+    "n_within_pairs": 12151,
+    "total_S1_holes": 9744,
+    "class_size_dist": {
+      "2": 5065,
+      "3": 2283,
+      "4": 32,
+      "5": 3,
+      "6": 1
+    },
+    "within_min": 4.19770622253418,
+    "within_median": 86.20934295654297,
+    "within_max": 322.5608825683594,
+    "top20_by_diameter": [
+      {
+        "diameter": 322.5608825683594,
+        "median": 311.1807861328125,
+        "size": 3
+      },
+      {
+        "diameter": 308.4713439941406,
+        "median": 308.4713439941406,
+        "size": 2
+      },
+      {
+        "diameter": 294.5724792480469,
+        "median": 197.4058837890625,
+        "size": 3
+      },
+      {
+        "diameter": 288.79974365234375,
+        "median": 267.9777526855469,
+        "size": 3
+      },
+      {
+        "diameter": 288.1378173828125,
+        "median": 288.1378173828125,
+        "size": 2
+      },
+      {
+        "diameter": 285.3683166503906,
+        "median": 202.41802978515625,
+        "size": 3
+      },
+      {
+        "diameter": 283.2192077636719,
+        "median": 262.97698974609375,
+        "size": 3
+      },
+      {
+        "diameter": 281.8883056640625,
+        "median": 226.7062530517578,
+        "size": 3
+      },
+      {
+        "diameter": 281.03070068359375,
+        "median": 252.06983947753906,
+        "size": 3
+      },
+      {
+        "diameter": 279.643798828125,
+        "median": 274.5447998046875,
+        "size": 3
+      },
+      {
+        "diameter": 278.6347351074219,
+        "median": 247.44659423828125,
+        "size": 3
+      },
+      {
+        "diameter": 277.67315673828125,
+        "median": 222.8001251220703,
+        "size": 3
+      },
+      {
+        "diameter": 275.038818359375,
+        "median": 228.0216064453125,
+        "size": 3
+      },
+      {
+        "diameter": 275.014892578125,
+        "median": 181.8349151611328,
+        "size": 3
+      },
+      {
+        "diameter": 272.2113952636719,
+        "median": 272.2113952636719,
+        "size": 2
+      },
+      {
+        "diameter": 270.0218200683594,
+        "median": 209.58656311035156,
+        "size": 3
+      },
+      {
+        "diameter": 269.1236572265625,
+        "median": 227.1267852783203,
+        "size": 3
+      },
+      {
+        "diameter": 268.1149597167969,
+        "median": 237.504150390625,
+        "size": 3
+      },
+      {
+        "diameter": 266.86376953125,
+        "median": 246.4898223876953,
+        "size": 3
+      },
+      {
+        "diameter": 266.6612243652344,
+        "median": 265.5654602050781,
+        "size": 3
+      }
+    ]
+  },
+  "separation_by_model": {
+    "MiniCPM5-2B": {
+      "within_median": 86.20934295654297,
+      "between_min": 4.26925802230835,
+      "ratio_between_within": 0.04952198770915617
+    },
+    "Qwen2.5-7B": {
+      "error": "CUDA error: device-side assert triggered\nSearch for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/g"
+    },
+    "Mistral-7B": {
+      "error": "CUDA error: device-side assert triggered\nSearch for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/g"
+    },
+    "Pythia-2.8B": {
+      "error": "CUDA error: device-side assert triggered\nSearch for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/g"
+    },
+    "SmolLM-1.7B": {
+      "error": "CUDA error: device-side assert triggered\nSearch for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/g"
+    },
+    "TinyLlama-1.1B": {
+      "error": "CUDA error: device-side assert triggered\nSearch for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/g"
+    },
+    "GPT2-medium": {
+      "error": "CUDA error: device-side assert triggered\nSearch for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/g"
+    },
+    "MiniCPM-Grassmann": {
+      "error": "CUDA error: device-side assert triggered\nSearch for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/g"
+    },
+    "MiniCPM-LM-only": {
+      "error": "CUDA error: device-side assert triggered\nSearch for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/g"
+    }
+  }
+}

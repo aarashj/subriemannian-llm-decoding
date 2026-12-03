@@ -1,0 +1,541 @@
+{
+  "generated_at_utc": "2026-11-06",
+  "scope": "INTERNAL traceability system. NOT referenced in the paper.",
+  "paper_claims": {
+    "P04-E-C8": {
+      "statement_short": "True per-token shift-gauge removal (axis=1) and RMS scale-gauge removal improve human-vs-random dominance in 5/12 and 4/12 families (cache already post-RMSNorm; axis=0 cone centering is distance-invariant, P04-L19e)",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/gauge_dominance.json",
+      "manuscript_section": "3.2",
+      "effective_n": 12,
+      "theorems": [
+        "P04-L12"
+      ],
+      "deviations": []
+    },
+    "P04-E-C12": {
+      "statement_short": "The behavioural pullback-Fisher metric G(h)=P W_U^T(diag(p)-pp^T)W_U P is rank-deficient but NOT rank 1-2: per-point effective rank r_eff = 5.1-12.6 (M=64) / 6.",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/fisher_nullspace_v3.json",
+      "manuscript_section": "3.4; 4.1",
+      "effective_n": 11,
+      "theorems": [
+        "P04-L1a",
+        "P04-L1b",
+        "P04-L1c",
+        "P04-L1d",
+        "P04-L2a",
+        "P04-L2b",
+        "P04-L2c",
+        "P04-L9a-NDim",
+        "P04-L16d",
+        "P04-L16a"
+      ],
+      "deviations": [
+        "P04-D-017",
+        "P04-D-018"
+      ]
+    },
+    "P04-E-C13": {
+      "statement_short": "Single-step steering along the LOCAL active directions beats the global MD contrast by 14-35x (local_md) and 19-60x (active_pos) in next-token flips across all ",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/active_steering_v2_shard0.json",
+      "manuscript_section": "4.4",
+      "effective_n": 400,
+      "theorems": [
+        "P04-L9a-NDim",
+        "P04-L9b"
+      ],
+      "deviations": [
+        "P04-D-017"
+      ]
+    },
+    "P04-E-C14": {
+      "statement_short": "The behavioural rank-2 bundle H2 is numerically NON-INVOLUTIVE: basis-free projector torsion tau_rel = 0.55 (tau_abs = 14.6), robust across eps 1e-5..1e-3, vs t",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/frobenius_v2.json",
+      "manuscript_section": "4.2",
+      "effective_n": 200,
+      "theorems": [
+        "P04-L4a",
+        "P04-L4b",
+        "P04-L5",
+        "P04-L13a",
+        "P04-L13b"
+      ],
+      "deviations": [
+        "P04-D-017"
+      ]
+    },
+    "P04-E-C15": {
+      "statement_short": "The entropy gauge of the local active direction is causally effective as a DIRECTIONAL knob on the entropy LEVEL (survives the corrected calibration): tracking ",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/tracking_v2_shard0.json",
+      "manuscript_section": "4.5",
+      "effective_n": 200,
+      "theorems": [
+        "P04-L8b",
+        "P04-L8c"
+      ],
+      "deviations": [
+        "P04-D-018"
+      ]
+    },
+    "P04-E-C16": {
+      "statement_short": "Behavioural paraphrasing bundling is universal: last-token same-basin ratio 1.53-2.57x in all 12 measured families, ratio defined on 11 (MiniCPM undefined: basi",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/crossmodel_basins.json",
+      "manuscript_section": "4.6",
+      "effective_n": 12,
+      "theorems": [
+        "P04-L6a"
+      ],
+      "deviations": []
+    },
+    "P04-E-C17": {
+      "statement_short": "The next-token-distribution geometry is shared across model families only WEAKLY-to-MODERATELY, and the Fisher-Rao advantage over Euclidean geometry is NOT esta",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/fisher_distance_paired.json",
+      "manuscript_section": "4.6",
+      "effective_n": 12,
+      "theorems": [
+        "P04-L16a",
+        "P04-L16b"
+      ],
+      "deviations": []
+    },
+    "P04-E-C18": {
+      "statement_short": "The H2 bundle over the 5344 states admits NO global involutive 2D leaf but has coherent local holonomy: smallest eigenvalue of the connection Laplacian mu1 = 0.",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/connection_dense_minicpm5_2b.json",
+      "manuscript_section": "4.3",
+      "effective_n": 1,
+      "theorems": [
+        "P04-L7a",
+        "P04-L7b"
+      ],
+      "deviations": []
+    },
+    "P04-E-C19": {
+      "statement_short": "The bracket direction v3 = T_Frob/||T_Frob|| IS the third Fisher eigenchannel: |cos(v3, v3_SVD)| median 0.893 (mean 0.763, p90 0.995; upper lambda3/lambda2 tert",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/bracket_correlation.json",
+      "manuscript_section": "4.3",
+      "effective_n": 200,
+      "theorems": [
+        "P04-L5",
+        "P04-L13b"
+      ],
+      "deviations": []
+    },
+    "P04-E-C20": {
+      "statement_short": "The entropy-gauged steering field F = sigma1 * v1+ is 85% a conservative gradient flow: Helmholtz-Hodge decomposition on the d_FR k-NN graph gives R2_Hodge = 0.",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/hodge.json",
+      "manuscript_section": "4.5",
+      "effective_n": 1,
+      "theorems": [
+        "P04-L10a",
+        "P04-L10b-NDim"
+      ],
+      "deviations": []
+    },
+    "P04-E-C21": {
+      "statement_short": "The bracket direction is a REAL third behavioural primitive: single-step steering along entropy-gauged +-v3 flips 8-55x more often than the global MD contrast (",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/bracket_steering_shard0.json",
+      "manuscript_section": "4.4",
+      "effective_n": 400,
+      "theorems": [
+        "P04-L5",
+        "P04-L13b"
+      ],
+      "deviations": []
+    },
+    "P04-E-C22": {
+      "statement_short": "The discriminating observables separate boundary-wandering from settling, directionally consistent with the analytic predictions but with magnitudes BELOW the p",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/tracking_v3_shard0.json",
+      "manuscript_section": "4.5",
+      "effective_n": 200,
+      "theorems": [
+        "P04-L8b",
+        "P04-L8c"
+      ],
+      "deviations": []
+    },
+    "P04-E-C23": {
+      "statement_short": "The non-involutivity of the rank-2 behavioural bundle is UNIVERSAL across model families and domains: projector torsion tau_rel = 0.51-0.69 in all 12 families (",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/crossmodel_torsion.json",
+      "manuscript_section": "4.2",
+      "effective_n": 12,
+      "theorems": [
+        "P04-L3a",
+        "P04-L3b",
+        "P04-L4a",
+        "P04-L4b",
+        "P04-L13a",
+        "P04-L13b"
+      ],
+      "deviations": [
+        "P04-D-024"
+      ]
+    },
+    "P04-E-C24": {
+      "statement_short": "The local-active steering law replicates across architectures: Qwen2.5-1.5B (active_pos 0.235->0.900, local_md 0.170->0.750, active_pos/md 14x at alpha=0.01) an",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/steering_qwen2.5_1.5b_shard0.json",
+      "manuscript_section": "4.4",
+      "effective_n": 3,
+      "theorems": [
+        "P04-L9a-NDim"
+      ],
+      "deviations": []
+    },
+    "P04-E-C25": {
+      "statement_short": "Dual/deflated active branching unlocks specific deterministic branches: steering along the biorthogonal (dual) or sequentially deflated (Gram-Schmidt) basis of ",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/dual_branching_qwen2.5_1.5b_shard0.json",
+      "manuscript_section": "4.4",
+      "effective_n": 3,
+      "theorems": [
+        "P04-L6b",
+        "P04-L11a-NDim"
+      ],
+      "deviations": []
+    },
+    "P04-E-C26": {
+      "statement_short": "Boundary-gated sparse steering does NOT concentrate the control effect at decision boundaries - the vortex-localization control hypothesis (C18-derived) is NOT ",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/boundary_gated_minicpm5_2b_shard0.json",
+      "manuscript_section": "4.4",
+      "effective_n": 2,
+      "theorems": [
+        "P04-L8a",
+        "P04-L8b",
+        "P04-L8c",
+        "P04-L8d"
+      ],
+      "deviations": []
+    },
+    "P04-E-C20b": {
+      "statement_short": "The conservative Hodge potential is UNIVERSAL: R2_Hodge = 0.687-0.939 across all 12 model families (z-scores 266-400 sigma vs per-family edge-shuffle nulls; Min",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/hodge_qwen2.5_0.5b.json",
+      "manuscript_section": "4.5",
+      "effective_n": 12,
+      "theorems": [
+        "P04-L10a",
+        "P04-L10b-NDim"
+      ],
+      "deviations": []
+    },
+    "P04-E-C28": {
+      "statement_short": "Subspace branch decoding attains its diversity with substantially better fluency than stochastic sampling, on both tested architectures: dual active branching (",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/branch_vs_sampling_minicpm5_2b_shard0.json",
+      "manuscript_section": "4.4",
+      "effective_n": 2,
+      "theorems": [
+        "P04-L11b"
+      ],
+      "deviations": []
+    },
+    "P04-E-C29": {
+      "statement_short": "43 machine-checked Lean-4 theorems (Lean 4.35.0 kernel, 0 sorry, no custom axioms, only core axioms propext/Classical.choice/Quot.sound) in 16 groups P04-L1..L1",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/lean4_verification_report.json",
+      "manuscript_section": "Appendix A",
+      "effective_n": 1,
+      "theorems": [
+        "P04-L1a",
+        "P04-L1b",
+        "P04-L1c",
+        "P04-L1d",
+        "P04-L2a",
+        "P04-L2b",
+        "P04-L2c",
+        "P04-L3a",
+        "P04-L3b",
+        "P04-L4a",
+        "P04-L4b",
+        "P04-L5",
+        "P04-L6a",
+        "P04-L6b",
+        "P04-L7a",
+        "P04-L7b",
+        "P04-L8a",
+        "P04-L8b",
+        "P04-L8c",
+        "P04-L8d",
+        "P04-L1b2-NDim",
+        "P04-L1c-NDim",
+        "P04-L6c-NDim",
+        "P04-L3b-NDim",
+        "P04-L9a-NDim",
+        "P04-L9b",
+        "P04-L10a",
+        "P04-L10b-NDim",
+        "P04-L11a-NDim",
+        "P04-L11b",
+        "P04-L12",
+        "P04-L13a",
+        "P04-L13b",
+        "P04-L14a-NDim",
+        "P04-L14b",
+        "P04-L14c",
+        "P04-L15a",
+        "P04-L15b",
+        "P04-L15c",
+        "P04-L16a",
+        "P04-L16b",
+        "P04-L16c",
+        "P04-L16d"
+      ],
+      "deviations": [
+        "P04-D-025"
+      ]
+    },
+    "P04-E-C31": {
+      "statement_short": "Latent KV-memory channel (P04-L15a) measured directly on MiniCPM5-2B: a 1-step-dead nullspace direction u in ker G(h_t) injected at the INPUT of the final decod",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/nullspace_reactivation.json",
+      "manuscript_section": "3.9 axis 1; 4.7",
+      "effective_n": 1,
+      "theorems": [
+        "P04-L15a",
+        "P04-L14c"
+      ],
+      "deviations": [
+        "P04-D-023"
+      ]
+    },
+    "P04-E-C30": {
+      "statement_short": "Zero-cost closed-form observables (Argon v2.0; from cached (h, p, W_U) alone, 200 points x 12 families, CPU): (O1) the closed-form Amari-Chentsov bracket direct",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/zero_cost_observables.json",
+      "manuscript_section": "3.9 axes 2-5; 4.7",
+      "effective_n": 12,
+      "theorems": [
+        "P04-L13b",
+        "P04-L15b",
+        "P04-L8a",
+        "P04-L8b",
+        "P04-L8c",
+        "P04-L8d",
+        "P04-L15c",
+        "P04-L11a-NDim"
+      ],
+      "deviations": [
+        "P04-D-024"
+      ]
+    },
+    "P04-E-C27": {
+      "statement_short": "Act-CAA (Active-Subspace Preconditioned CAA, Argon Anwendung C): projecting the global certainty contrast v_CAA (learned on a strict 4000/1000 train/test split ",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/act_caa_benchmark.json",
+      "manuscript_section": "3.9 axis 2; 4.7",
+      "effective_n": 12,
+      "theorems": [
+        "P04-L9a-NDim",
+        "P04-L11a-NDim",
+        "P04-L15b"
+      ],
+      "deviations": []
+    },
+    "P04-E-C33": {
+      "statement_short": "GSM8K reasoning-fork localization (100 test questions, greedy CoT, pinned R1-Distill-8B, 40,529 steps, 80% solved): the vortex index kappa_23 does NOT concentra",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/gsm8k_fork_localization.json",
+      "manuscript_section": "3.9 axis 5; 4.7",
+      "effective_n": 1,
+      "theorems": [
+        "P04-L15c",
+        "P04-L10a",
+        "P04-L10b-NDim"
+      ],
+      "deviations": []
+    },
+    "P04-E-C32": {
+      "statement_short": "MoE chamber-invariance (OLMoE-1B-7B-0924, fine-grained MoE, 64 experts top-8 active, pinned revision 6d84c485..., first MoE family in the pool): the terminal W_",
+      "status": "SUPPORTED",
+      "result_file": "results/P04_phase2_quotient/crossmodel_torsion.json",
+      "manuscript_section": "3.9 axis 4; 4.7",
+      "effective_n": 1,
+      "theorems": [
+        "P04-L13a",
+        "P04-L13b",
+        "P04-L16a"
+      ],
+      "deviations": []
+    }
+  },
+  "result_files": {
+    "results/P04_phase2_quotient/act_caa_benchmark.json": {
+      "claims": [
+        "P04-E-C27"
+      ]
+    },
+    "results/P04_phase2_quotient/active_steering_v2_shard0.json": {
+      "claims": [
+        "P04-E-C13"
+      ]
+    },
+    "results/P04_phase2_quotient/boundary_gated_minicpm5_2b_shard0.json": {
+      "claims": [
+        "P04-E-C26"
+      ]
+    },
+    "results/P04_phase2_quotient/bracket_correlation.json": {
+      "claims": [
+        "P04-E-C19"
+      ]
+    },
+    "results/P04_phase2_quotient/bracket_steering_shard0.json": {
+      "claims": [
+        "P04-E-C21"
+      ]
+    },
+    "results/P04_phase2_quotient/branch_vs_sampling_minicpm5_2b_shard0.json": {
+      "claims": [
+        "P04-E-C28"
+      ]
+    },
+    "results/P04_phase2_quotient/connection_dense_minicpm5_2b.json": {
+      "claims": [
+        "P04-E-C18"
+      ]
+    },
+    "results/P04_phase2_quotient/crossmodel_basins.json": {
+      "claims": [
+        "P04-E-C16"
+      ]
+    },
+    "results/P04_phase2_quotient/crossmodel_torsion.json": {
+      "claims": [
+        "P04-E-C23",
+        "P04-E-C32"
+      ]
+    },
+    "results/P04_phase2_quotient/dual_branching_qwen2.5_1.5b_shard0.json": {
+      "claims": [
+        "P04-E-C25"
+      ]
+    },
+    "results/P04_phase2_quotient/fisher_distance_paired.json": {
+      "claims": [
+        "P04-E-C17"
+      ]
+    },
+    "results/P04_phase2_quotient/fisher_nullspace_v3.json": {
+      "claims": [
+        "P04-E-C12"
+      ]
+    },
+    "results/P04_phase2_quotient/frobenius_v2.json": {
+      "claims": [
+        "P04-E-C14"
+      ]
+    },
+    "results/P04_phase2_quotient/gauge_dominance.json": {
+      "claims": [
+        "P04-E-C8"
+      ]
+    },
+    "results/P04_phase2_quotient/gsm8k_fork_localization.json": {
+      "claims": [
+        "P04-E-C33"
+      ]
+    },
+    "results/P04_phase2_quotient/hodge.json": {
+      "claims": [
+        "P04-E-C20"
+      ]
+    },
+    "results/P04_phase2_quotient/hodge_qwen2.5_0.5b.json": {
+      "claims": [
+        "P04-E-C20b"
+      ]
+    },
+    "results/P04_phase2_quotient/lean4_verification_report.json": {
+      "claims": [
+        "P04-E-C29"
+      ]
+    },
+    "results/P04_phase2_quotient/nullspace_reactivation.json": {
+      "claims": [
+        "P04-E-C31"
+      ]
+    },
+    "results/P04_phase2_quotient/steering_qwen2.5_1.5b_shard0.json": {
+      "claims": [
+        "P04-E-C24"
+      ]
+    },
+    "results/P04_phase2_quotient/tracking_v2_shard0.json": {
+      "claims": [
+        "P04-E-C15"
+      ]
+    },
+    "results/P04_phase2_quotient/tracking_v3_shard0.json": {
+      "claims": [
+        "P04-E-C22"
+      ]
+    },
+    "results/P04_phase2_quotient/zero_cost_observables.json": {
+      "claims": [
+        "P04-E-C30"
+      ]
+    }
+  },
+  "lean_groups": {
+    "P04-L1a": "Deviation P04-D-017 / Section 3.3",
+    "P04-L1b": "Section 3.3 (Unit-Norm Tangent Projector, radial annihilation)",
+    "P04-L1c": "Section 3.3 (Unit-Norm Tangent Projector, idempotence)",
+    "P04-L1d": "Deviation P04-D-017 / Section 3.3",
+    "P04-L2a": "Section 3.3 (Pullback-Fisher symmetry)",
+    "P04-L2b": "Section 3.3 (Pullback-Fisher PSD)",
+    "P04-L2c": "Section 3.3 (Pullback-Fisher nullspace annihilation)",
+    "P04-L3a": "Appendix A Proposition 2 / Section 3.5",
+    "P04-L3b": "Appendix A Proposition 2 / Section 3.5",
+    "P04-L4a": "Appendix A Proposition 1 / Section 3.5",
+    "P04-L4b": "Appendix A Proposition 1 / Section 3.5",
+    "P04-L5": "Appendix A Proposition 3 / Section 4.3",
+    "P04-L6a": "Section 4.4 (Claim C24)",
+    "P04-L6b": "Section 4.4 (Claim C25)",
+    "P04-L7a": "Appendix A Proposition 4",
+    "P04-L7b": "Appendix A Proposition 4",
+    "P04-L8a": "Appendix A Proposition 5 / Section 4.4",
+    "P04-L8b": "Appendix A Proposition 5 / Section 4.4",
+    "P04-L8c": "Appendix A Proposition 5 / Section 4.4",
+    "P04-L8d": "Appendix A Proposition 5 / Section 4.4",
+    "P04-L1b2-NDim": "Section 3.3 (n-Dimensional radial annihilation)",
+    "P04-L1c-NDim": "Section 3.3 (n-Dimensional idempotence)",
+    "P04-L6c-NDim": "Section 4.4 (n-Dimensional active-combination orthogonality)",
+    "P04-L3b-NDim": "Appendix A Proposition 2 (n-Dimensional)",
+    "P04-L9a-NDim": "Appendix A Proposition 6 / Section 4.1",
+    "P04-L9b": "Appendix A Proposition 6 / Section 4.1",
+    "P04-L10a": "Appendix A Proposition 7 / Section 4.3",
+    "P04-L10b-NDim": "Appendix A Proposition 7 / Section 4.3",
+    "P04-L11a-NDim": "Appendix A Proposition 8 / Section 4.4",
+    "P04-L11b": "Appendix A Proposition 8 / Section 4.4",
+    "P04-L12": "Appendix A Proposition 9 / Section 3.2",
+    "P04-L13a": "Appendix A Proposition 10 / Section 3.5 & 4.2",
+    "P04-L13b": "Appendix A Proposition 10 / Section 4.2 & 4.3",
+    "P04-L14a-NDim": "Appendix A Proposition 11 / Section 5",
+    "P04-L14b": "Appendix A Proposition 11 / Section 5",
+    "P04-L14c": "Appendix A Proposition 11 / Section 5",
+    "P04-L15a": "Appendix A Proposition 12 / Section 3.9 axis 1 & 4.7 (C31)",
+    "P04-L15b": "Appendix A Proposition 12 / Section 3.9 axis 2 & 4.7 (C30-O5)",
+    "P04-L15c": "Appendix A Proposition 12 / Section 3.9 axis 5 & 4.7 (C30-O7, C33)",
+    "P04-L16a": "Appendix A Proposition 13 / Section 5 (Balestriero & LeCun 2026, arXiv:2610.39302)",
+    "P04-L16b": "Appendix A Proposition 13 / Section 5 (Claim C17 interpretation)",
+    "P04-L16c": "Appendix A Proposition 13 / Deviation P04-D-014 (Su et al. 2024)",
+    "P04-L16d": "Appendix A Proposition 13 / Section 5 (Haviv et al. 2022 & Claim C12)"
+  },
+  "counts": {
+    "claims_tracked": 24,
+    "theorems": 43
+  }
+}

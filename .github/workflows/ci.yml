@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  lean-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4 (elan)
+        run: |
+          TOOLCHAIN="$(tr -d '\r\n' < formal/lean-toolchain)"
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain "$TOOLCHAIN"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Check Lean file directly
+        run: lean -j 1 -DwarningAsError=true formal/P04_SubRiemannian.lean
+      - name: Build with Lake
+        working-directory: formal
+        run: lake build
+
+  python-and-checksums:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify SHA256SUMS
+        run: |
+          (cd docs/preregistration && sha256sum -c SHA256SUMS)
+          (cd results/P04_phase1_content_quotient && sha256sum -c SHA256SUMS)
+          (cd results/P04_phase2_quotient && sha256sum -c SHA256SUMS)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install -e ".[dev]"
+      - name: Run CPU smoke tests
+        run: pytest -v tests/

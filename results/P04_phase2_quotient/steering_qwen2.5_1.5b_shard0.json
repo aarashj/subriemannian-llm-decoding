@@ -1,0 +1,98 @@
+{
+  "generated_at_utc": "2026-11-05T14:20:08.323921+00:00",
+  "script": "scripts/p04_crossmodel_steering.py",
+  "slug": "qwen2.5_1.5b",
+  "model": "Qwen/Qwen2.5-1.5B",
+  "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "n_prompts": 200,
+  "alphas": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "results": {
+    "0.005": {
+      "alpha": 0.005,
+      "rand_nextflip": 0.01,
+      "rand_trajflip": 0.01,
+      "md_nextflip": 0.01,
+      "md_trajflip": 0.01,
+      "local_md_nextflip": 0.17,
+      "local_md_trajflip": 0.17,
+      "active_pos_nextflip": 0.235,
+      "active_pos_trajflip": 0.235,
+      "active_neg_nextflip": 0.135,
+      "active_neg_trajflip": 0.135,
+      "v3_pos_nextflip": 0.07,
+      "v3_pos_trajflip": 0.07,
+      "v3_neg_nextflip": 0.07,
+      "v3_neg_trajflip": 0.07
+    },
+    "0.01": {
+      "alpha": 0.01,
+      "rand_nextflip": 0.01,
+      "rand_trajflip": 0.01,
+      "md_nextflip": 0.03,
+      "md_trajflip": 0.03,
+      "local_md_nextflip": 0.315,
+      "local_md_trajflip": 0.315,
+      "active_pos_nextflip": 0.425,
+      "active_pos_trajflip": 0.425,
+      "active_neg_nextflip": 0.15,
+      "active_neg_trajflip": 0.15,
+      "v3_pos_nextflip": 0.175,
+      "v3_pos_trajflip": 0.175,
+      "v3_neg_nextflip": 0.1,
+      "v3_neg_trajflip": 0.1
+    },
+    "0.02": {
+      "alpha": 0.02,
+      "rand_nextflip": 0.035,
+      "rand_trajflip": 0.035,
+      "md_nextflip": 0.035,
+      "md_trajflip": 0.035,
+      "local_md_nextflip": 0.605,
+      "local_md_trajflip": 0.605,
+      "active_pos_nextflip": 0.805,
+      "active_pos_trajflip": 0.805,
+      "active_neg_nextflip": 0.175,
+      "active_neg_trajflip": 0.175,
+      "v3_pos_nextflip": 0.35,
+      "v3_pos_trajflip": 0.35,
+      "v3_neg_nextflip": 0.245,
+      "v3_neg_trajflip": 0.245
+    },
+    "0.05": {
+      "alpha": 0.05,
+      "rand_nextflip": 0.065,
+      "rand_trajflip": 0.065,
+      "md_nextflip": 0.095,
+      "md_trajflip": 0.095,
+      "local_md_nextflip": 0.75,
+      "local_md_trajflip": 0.75,
+      "active_pos_nextflip": 0.9,
+      "active_pos_trajflip": 0.9,
+      "active_neg_nextflip": 0.23,
+      "active_neg_trajflip": 0.23,
+      "v3_pos_nextflip": 0.9,
+      "v3_pos_trajflip": 0.9,
+      "v3_neg_nextflip": 0.725,
+      "v3_neg_trajflip": 0.725
+    }
+  },
+  "branching_at_alpha_0.01": {
+    "distinct_first_tokens_across_4_channels": {
+      "mean": 1.74,
+      "frac_ge_3": 0.135,
+      "frac_ge_4": 0.005
+    },
+    "channels": [
+      "active_pos",
+      "v3_pos",
+      "v3_neg",
+      "local_md"
+    ]
+  },
+  "elapsed_sec": 145.1
+}

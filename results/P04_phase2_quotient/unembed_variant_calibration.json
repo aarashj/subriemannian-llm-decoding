@@ -1,0 +1,139 @@
+{
+  "generated_at_utc": "2026-11-14T23:41:06.822690+00:00",
+  "script": "scripts/p04_unembed_calibration.py",
+  "note": "Calibrates cached hlast (out.hidden_states[-1], already post-final-norm in HF CausalLMs) vs hypothetical re-application of final LayerNorm/RMSNorm (including sqrt(d) scale and bias when present).",
+  "rows": {
+    "qwen2.5_0.5b": {
+      "model": "Qwen/Qwen2.5-0.5B",
+      "variant": "raw",
+      "kl_raw_median": 0.0005514373684885759,
+      "kl_gain_median": 0.37752090931898413,
+      "has_final_norm_tensor": true,
+      "has_bias": false,
+      "norm_tensor": "model.norm.weight",
+      "snapshot": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "cache_semantics": "post_final_norm (out.hidden_states[-1])"
+    },
+    "qwen2.5_1.5b": {
+      "model": "Qwen/Qwen2.5-1.5B",
+      "variant": "raw",
+      "kl_raw_median": 0.0009454250859104423,
+      "kl_gain_median": 0.804437235311437,
+      "has_final_norm_tensor": true,
+      "has_bias": false,
+      "norm_tensor": "model.norm.weight",
+      "snapshot": "8faed761d45a263340a0528343f099c05c9a4323",
+      "cache_semantics": "post_final_norm (out.hidden_states[-1])"
+    },
+    "qwen2.5_3b": {
+      "model": "Qwen/Qwen2.5-3B",
+      "variant": "raw",
+      "kl_raw_median": 0.000290200936733793,
+      "kl_gain_median": 2.1246504363942513,
+      "has_final_norm_tensor": true,
+      "has_bias": false,
+      "norm_tensor": "model.norm.weight",
+      "snapshot": "3aab1f1954e9cc14eb9509a215f9e5ca08227a9b",
+      "cache_semantics": "post_final_norm (out.hidden_states[-1])"
+    },
+    "glm_edge_1.5b": {
+      "model": "THUDM/glm-edge-1.5b-chat",
+      "variant": "raw",
+      "kl_raw_median": 0.000318205101787656,
+      "kl_gain_median": 2.0921444625675916,
+      "has_final_norm_tensor": true,
+      "has_bias": false,
+      "norm_tensor": "model.norm.weight",
+      "snapshot": "7b201d3c160c25beda4cf0d107617ad975cd1ca8",
+      "cache_semantics": "post_final_norm (out.hidden_states[-1])"
+    },
+    "tinyllama_1.1b": {
+      "model": "TinyLlama/TinyLlama_v1.1",
+      "variant": "raw",
+      "kl_raw_median": 0.002331559830659396,
+      "kl_gain_median": 0.08921077417087184,
+      "has_final_norm_tensor": true,
+      "has_bias": false,
+      "norm_tensor": "model.norm.weight",
+      "snapshot": "ff3c701f2424c7625fdefb9dd470f45ef18b02d6",
+      "cache_semantics": "post_final_norm (out.hidden_states[-1])"
+    },
+    "ds_r1_llama_8b": {
+      "model": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "variant": "raw",
+      "kl_raw_median": 0.0004361756486110066,
+      "kl_gain_median": 0.11612628019939747,
+      "has_final_norm_tensor": true,
+      "has_bias": false,
+      "norm_tensor": "model.norm.weight",
+      "snapshot": "74fbf131a939963dd1e244389bb61ad0d0440a4d",
+      "cache_semantics": "post_final_norm (out.hidden_states[-1])"
+    },
+    "smollm2_1.7b": {
+      "model": "HuggingFaceTB/SmolLM2-1.7B",
+      "variant": "raw",
+      "kl_raw_median": 0.00017006744755752553,
+      "kl_gain_median": 0.7646247609465685,
+      "has_final_norm_tensor": true,
+      "has_bias": false,
+      "norm_tensor": "model.norm.weight",
+      "snapshot": "effd688a12921b4cc83e3312b6feb579f70f9c71",
+      "cache_semantics": "post_final_norm (out.hidden_states[-1])"
+    },
+    "opt_1.3b": {
+      "model": "facebook/opt-1.3b",
+      "variant": "raw",
+      "kl_raw_median": 0.0006060075873481211,
+      "kl_gain_median": 0.5824475409113085,
+      "has_final_norm_tensor": true,
+      "has_bias": true,
+      "norm_tensor": "model.decoder.final_layer_norm.weight",
+      "snapshot": "3f5c25d0bc631cb57ac65913f76e22c2dfb61d62",
+      "cache_semantics": "post_final_norm (out.hidden_states[-1])"
+    },
+    "mistral_7b": {
+      "model": "mistralai/Mistral-7B-v0.1",
+      "variant": "raw",
+      "kl_raw_median": 0.00022452064528920832,
+      "kl_gain_median": 0.6026984583431695,
+      "has_final_norm_tensor": true,
+      "has_bias": false,
+      "norm_tensor": "model.norm.weight",
+      "snapshot": "27d67f1b5f57dc0953326b2601d68371d40ea8da",
+      "cache_semantics": "post_final_norm (out.hidden_states[-1])"
+    },
+    "pythia_1.4b": {
+      "model": "EleutherAI/pythia-1.4b",
+      "variant": "raw",
+      "kl_raw_median": 0.00012664932625586277,
+      "kl_gain_median": 0.19795344282210797,
+      "has_final_norm_tensor": true,
+      "has_bias": true,
+      "norm_tensor": "gpt_neox.final_layer_norm.weight",
+      "snapshot": "fedc38a16eea3bd36a96b906d78d11d2ce18ed79",
+      "cache_semantics": "post_final_norm (out.hidden_states[-1])"
+    },
+    "gpt2_medium": {
+      "model": "openai-community/gpt2-medium",
+      "variant": "raw",
+      "kl_raw_median": 0.0011520135487343723,
+      "kl_gain_median": 1.4167631379863324,
+      "has_final_norm_tensor": true,
+      "has_bias": true,
+      "norm_tensor": "ln_f.weight",
+      "snapshot": "6dcaa7a952f72f9298047fd5137cd6e4f05f41da",
+      "cache_semantics": "post_final_norm (out.hidden_states[-1])"
+    },
+    "minicpm5_2b": {
+      "model": "openbmb/MiniCPM5-2B",
+      "variant": "raw",
+      "kl_raw_median": 2.399082186284947e-05,
+      "kl_gain_median": 2.170933267516795,
+      "has_final_norm_tensor": true,
+      "has_bias": false,
+      "norm_tensor": "model.norm.weight",
+      "snapshot": "f97400052a43d642bbc6e9975e2397e3ae6a6b52",
+      "cache_semantics": "post_final_norm (out.hidden_states[-1])"
+    }
+  }
+}

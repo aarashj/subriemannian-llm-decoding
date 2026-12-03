@@ -1,0 +1,54 @@
+{
+  "generated_at_utc": "2026-11-03T21:33:24.805653+00:00",
+  "script": "scripts/p04_phase2_k_sweep.py",
+  "status": "exploratory (GATE-01 creative_next_moves #1); human pairs used as validation score ONLY",
+  "seed": 20261103,
+  "ks": [
+    300,
+    1000,
+    3000,
+    10000
+  ],
+  "results": {
+    "300": {
+      "tau_q95_random": 0.03946713101050011,
+      "coverage_below_tau": 0.9499914985547543,
+      "saturation_share_dots_lt_1e-6": 0.0,
+      "median_dF_random": 0.014388869471129537,
+      "median_dF_human": 0.006949827095822562,
+      "dominance_P_human_lt_random": 0.7787142375773078,
+      "elapsed_sec": 1.8
+    },
+    "1000": {
+      "tau_q95_random": 0.02169562414772361,
+      "coverage_below_tau": 0.9499914985547543,
+      "saturation_share_dots_lt_1e-6": 0.0,
+      "median_dF_random": 0.008131044661254307,
+      "median_dF_human": 0.00392937522017051,
+      "dominance_P_human_lt_random": 0.7822903595027791,
+      "elapsed_sec": 1.4
+    },
+    "3000": {
+      "tau_q95_random": 0.012538075491499202,
+      "coverage_below_tau": 0.9499914985547543,
+      "saturation_share_dots_lt_1e-6": 0.0,
+      "median_dF_random": 0.004741246501977596,
+      "median_dF_human": 0.002317411544548439,
+      "dominance_P_human_lt_random": 0.7835014080980762,
+      "elapsed_sec": 2.8
+    },
+    "10000": {
+      "tau_q95_random": 0.006871270737136461,
+      "coverage_below_tau": 0.9499914985547543,
+      "saturation_share_dots_lt_1e-6": 0.0,
+      "median_dF_random": 0.0026011970903192672,
+      "median_dF_human": 0.0012819628130023328,
+      "dominance_P_human_lt_random": 0.7820291200321345,
+      "elapsed_sec": 7.8
+    }
+  },
+  "sanity": {
+    "k3000_tau_cross_check_vs_construct": true
+  },
+  "elapsed_sec": 13.9
+}

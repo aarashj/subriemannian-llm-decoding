@@ -1,0 +1,73 @@
+{
+  "generated_at_utc": "2026-11-05T00:23:13.860622+00:00",
+  "script": "scripts/p04_active_steering.py",
+  "model": "openbmb/MiniCPM5-2B",
+  "revision": "f97400052a43d642bbc6e9975e2397e3ae6a6b52",
+  "n_prompts": 300,
+  "alphas": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "results": {
+    "0.005": {
+      "alpha": 0.005,
+      "lam": 0.635,
+      "rand_nextflip": 0.0033333333333333335,
+      "rand_trajflip": 0.15333333333333332,
+      "md_nextflip": 0.006666666666666667,
+      "md_trajflip": 0.31666666666666665,
+      "local_md_nextflip": 0.013333333333333334,
+      "local_md_trajflip": 0.4,
+      "active_pos_nextflip": 0.006666666666666667,
+      "active_pos_trajflip": 0.37333333333333335,
+      "active_neg_nextflip": 0.013333333333333334,
+      "active_neg_trajflip": 0.3466666666666667
+    },
+    "0.01": {
+      "alpha": 0.01,
+      "lam": 1.27,
+      "rand_nextflip": 0.006666666666666667,
+      "rand_trajflip": 0.2966666666666667,
+      "md_nextflip": 0.006666666666666667,
+      "md_trajflip": 0.38,
+      "local_md_nextflip": 0.016666666666666666,
+      "local_md_trajflip": 0.4666666666666667,
+      "active_pos_nextflip": 0.013333333333333334,
+      "active_pos_trajflip": 0.4533333333333333,
+      "active_neg_nextflip": 0.006666666666666667,
+      "active_neg_trajflip": 0.4266666666666667
+    },
+    "0.02": {
+      "alpha": 0.02,
+      "lam": 2.54,
+      "rand_nextflip": 0.02,
+      "rand_trajflip": 0.49333333333333335,
+      "md_nextflip": 0.006666666666666667,
+      "md_trajflip": 0.4866666666666667,
+      "local_md_nextflip": 0.02,
+      "local_md_trajflip": 0.6166666666666667,
+      "active_pos_nextflip": 0.013333333333333334,
+      "active_pos_trajflip": 0.58,
+      "active_neg_nextflip": 0.01,
+      "active_neg_trajflip": 0.5
+    },
+    "0.05": {
+      "alpha": 0.05,
+      "lam": 6.3500000000000005,
+      "rand_nextflip": 0.04,
+      "rand_trajflip": 0.68,
+      "md_nextflip": 0.023333333333333334,
+      "md_trajflip": 0.64,
+      "local_md_nextflip": 0.05333333333333334,
+      "local_md_trajflip": 0.8,
+      "active_pos_nextflip": 0.03333333333333333,
+      "active_pos_trajflip": 0.8033333333333333,
+      "active_neg_nextflip": 0.02666666666666667,
+      "active_neg_trajflip": 0.7533333333333333
+    }
+  },
+  "prediction": "local_md/active must beat md by 4x-17x (Argon §4)",
+  "elapsed_sec": 266.3
+}

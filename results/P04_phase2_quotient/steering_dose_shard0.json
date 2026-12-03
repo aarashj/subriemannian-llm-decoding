@@ -1,0 +1,80 @@
+{
+  "generated_at_utc": "2026-11-04T23:13:56.459738+00:00",
+  "script": "scripts/p04_steering_dose.py",
+  "model": "openbmb/MiniCPM5-2B",
+  "revision": "f97400052a43d642bbc6e9975e2397e3ae6a6b52",
+  "basin": "T50",
+  "n_prompts": 300,
+  "alphas": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "results": {
+    "0.005": {
+      "alpha": 0.005,
+      "lam": 0.635,
+      "lda_nextflip": 0.0033333333333333335,
+      "lda_trajflip": 0.17333333333333334,
+      "md_nextflip": 0.006666666666666667,
+      "md_trajflip": 0.2633333333333333,
+      "esc_nextflip": 0.013333333333333334,
+      "esc_trajflip": 0.18333333333333332,
+      "mdl_nextflip": 0.01,
+      "mdl_trajflip": 0.29333333333333333,
+      "rand_nextflip": 0.0033333333333333335,
+      "rand_trajflip": 0.14666666666666667
+    },
+    "0.01": {
+      "alpha": 0.01,
+      "lam": 1.27,
+      "lda_nextflip": 0.006666666666666667,
+      "lda_trajflip": 0.2633333333333333,
+      "md_nextflip": 0.0033333333333333335,
+      "md_trajflip": 0.33,
+      "esc_nextflip": 0.0033333333333333335,
+      "esc_trajflip": 0.2633333333333333,
+      "mdl_nextflip": 0.0033333333333333335,
+      "mdl_trajflip": 0.33666666666666667,
+      "rand_nextflip": 0.013333333333333334,
+      "rand_trajflip": 0.2733333333333333
+    },
+    "0.02": {
+      "alpha": 0.02,
+      "lam": 2.54,
+      "lda_nextflip": 0.016666666666666666,
+      "lda_trajflip": 0.4166666666666667,
+      "md_nextflip": 0.01,
+      "md_trajflip": 0.39666666666666667,
+      "esc_nextflip": 0.02,
+      "esc_trajflip": 0.43666666666666665,
+      "mdl_nextflip": 0.02,
+      "mdl_trajflip": 0.44333333333333336,
+      "rand_nextflip": 0.013333333333333334,
+      "rand_trajflip": 0.45
+    },
+    "0.05": {
+      "alpha": 0.05,
+      "lam": 6.3500000000000005,
+      "lda_nextflip": 0.023333333333333334,
+      "lda_trajflip": 0.7,
+      "md_nextflip": 0.04,
+      "md_trajflip": 0.6566666666666666,
+      "esc_nextflip": 0.03,
+      "esc_trajflip": 0.7066666666666667,
+      "mdl_nextflip": 0.04,
+      "mdl_trajflip": 0.63,
+      "rand_nextflip": 0.03,
+      "rand_trajflip": 0.69
+    }
+  },
+  "verdict": "NO_AXIS_EFFECTIVE",
+  "axis_verdicts": {
+    "md": "2/4 doses above random; max_ratio=0.95",
+    "esc": "2/4 doses above random; max_ratio=1.02",
+    "mdl": "2/4 doses above random; max_ratio=0.91",
+    "lda": "2/4 doses above random; max_ratio=1.01"
+  },
+  "elapsed_sec": 147.3
+}

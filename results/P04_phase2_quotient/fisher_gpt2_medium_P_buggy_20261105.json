@@ -1,0 +1,17 @@
+{
+  "generated_at_utc": "2026-11-05T09:36:47.529376+00:00",
+  "script": "scripts/p04_crossmodel_fisher.py",
+  "slug": "gpt2_medium",
+  "n_points": 100,
+  "d": 1024,
+  "r_eff": {
+    "mean": 1.0000002086644846,
+    "median": 1.000000031854302,
+    "p90": 1.0000001622650634
+  },
+  "lam1": {
+    "mean": 342069554.08547944,
+    "median": 101583643.91211319
+  },
+  "elapsed_sec": 3.7
+}

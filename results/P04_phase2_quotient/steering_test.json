@@ -1,0 +1,22 @@
+{
+  "script": "p04_merge_steering.py",
+  "n_shards": 2,
+  "basin_flip_rates": {
+    "lda_pos": 0.7033333333333334,
+    "lda_neg": 0.74,
+    "md_pos": 0.6950000000000001,
+    "md_neg": 0.7283333333333333,
+    "rand_pos": 0.8066666666666666,
+    "rand_neg": 0.7466666666666667
+  },
+  "lda_mean": 0.7216666666666667,
+  "md_mean": 0.7116666666666667,
+  "rand_mean": 0.7766666666666666,
+  "ratio_lda_over_rand": 0.9291845493550269,
+  "ratio_md_over_rand": 0.9163090128743567,
+  "verdict": "NO_AXIS_EFFECTIVE",
+  "shards": [
+    "results/P04_phase2_quotient/steering_shard0.json",
+    "results/P04_phase2_quotient/steering_shard1.json"
+  ]
+}

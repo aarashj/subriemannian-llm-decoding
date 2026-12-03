@@ -1,0 +1,133 @@
+{
+  "generated_at_utc": "2026-11-14T23:39:18.262147+00:00",
+  "script": "scripts/p04_phase2_gauge_dominance.py",
+  "status": "round-2 candidate test 1 (GATE-07); zero forwards; gauge reduction = centering + RMS-normalisation",
+  "seed": 20261103,
+  "n_present": 12,
+  "n_centering_better": 5,
+  "n_norming_better": 4,
+  "verdict_rule": "sharpens iff >= 8/12 improve",
+  "results": {
+    "minicpm5_2b": {
+      "dim": 2048,
+      "dominance_raw": 0.9528607658434517,
+      "dominance_centered": 0.9528822442495937,
+      "dominance_rmsnormed": 0.9484279781249699,
+      "dominance_rmsnormed_scale_only": 0.9483924835329525,
+      "delta_centered": 2.1478406141972606e-05,
+      "delta_normed": -0.004432787718481768,
+      "delta_normed_scale_only": -0.0044682823104992275
+    },
+    "qwen2.5_0.5b": {
+      "dim": 896,
+      "dominance_raw": 0.9632159661112604,
+      "dominance_centered": 0.9632516496202466,
+      "dominance_rmsnormed": 0.9616532958078354,
+      "dominance_rmsnormed_scale_only": 0.9616452486715695,
+      "delta_centered": 3.56835089861951e-05,
+      "delta_normed": -0.00156267030342494,
+      "delta_normed_scale_only": -0.0015707174396908385
+    },
+    "qwen2.5_1.5b": {
+      "dim": 1536,
+      "dominance_raw": 0.9517880371664635,
+      "dominance_centered": 0.951791423139827,
+      "dominance_rmsnormed": 0.9499248907911875,
+      "dominance_rmsnormed_scale_only": 0.949926213209969,
+      "delta_centered": 3.385973363467798e-06,
+      "delta_normed": -0.0018631463752760702,
+      "delta_normed_scale_only": -0.0018618239564945904
+    },
+    "qwen2.5_3b": {
+      "dim": 2048,
+      "dominance_raw": 0.9529030723454008,
+      "dominance_centered": 0.9529107525467851,
+      "dominance_rmsnormed": 0.9495192751601772,
+      "dominance_rmsnormed_scale_only": 0.9495126703323074,
+      "delta_centered": 7.680201384308027e-06,
+      "delta_normed": -0.003383797185223636,
+      "delta_normed_scale_only": -0.0033904020130934853
+    },
+    "glm_edge_1.5b": {
+      "dim": 2048,
+      "dominance_raw": 0.6803192576156036,
+      "dominance_centered": 0.6802788366503235,
+      "dominance_rmsnormed": 0.6805994723425539,
+      "dominance_rmsnormed_scale_only": 0.6805849039378467,
+      "delta_centered": -4.042096528011907e-05,
+      "delta_normed": 0.0002802147269502786,
+      "delta_normed_scale_only": 0.0002656463222430183
+    },
+    "tinyllama_1.1b": {
+      "dim": 2048,
+      "dominance_raw": 0.859148412658412,
+      "dominance_centered": 0.8591454917114333,
+      "dominance_rmsnormed": 0.8613952457642463,
+      "dominance_rmsnormed_scale_only": 0.8614018360600416,
+      "delta_centered": -2.9209469787350173e-06,
+      "delta_normed": 0.0022468331058342894,
+      "delta_normed_scale_only": 0.002253423401629595
+    },
+    "ds_r1_llama_8b": {
+      "dim": 4096,
+      "dominance_raw": 0.9671421729779788,
+      "dominance_centered": 0.9671415735299047,
+      "dominance_rmsnormed": 0.9668963738365126,
+      "dominance_rmsnormed_scale_only": 0.9669036435067917,
+      "delta_centered": -5.994480740678654e-07,
+      "delta_normed": -0.0002457991414661631,
+      "delta_normed_scale_only": -0.00023852947118707668
+    },
+    "smollm2_1.7b": {
+      "dim": 2048,
+      "dominance_raw": 0.9441711411317694,
+      "dominance_centered": 0.9441709122515957,
+      "dominance_rmsnormed": 0.9395289571184966,
+      "dominance_rmsnormed_scale_only": 0.9395196965540081,
+      "delta_centered": -2.2888017370270575e-07,
+      "delta_normed": -0.004642184013272765,
+      "delta_normed_scale_only": -0.004651444577761232
+    },
+    "opt_1.3b": {
+      "dim": 2048,
+      "dominance_raw": 0.9841269710365836,
+      "dominance_centered": 0.9841269710365836,
+      "dominance_rmsnormed": 0.9841164607136864,
+      "dominance_rmsnormed_scale_only": 0.9841164498146305,
+      "delta_centered": 0.0,
+      "delta_normed": -1.0510322897228086e-05,
+      "delta_normed_scale_only": -1.0521221953108117e-05
+    },
+    "gpt2_medium": {
+      "dim": 1024,
+      "dominance_raw": 0.7105197240595922,
+      "dominance_centered": 0.7105319528003016,
+      "dominance_rmsnormed": 0.7277723191874693,
+      "dominance_rmsnormed_scale_only": 0.7277750148872929,
+      "delta_centered": 1.2228740709385733e-05,
+      "delta_normed": 0.017252595127877135,
+      "delta_normed_scale_only": 0.01725529082770072
+    },
+    "mistral_7b": {
+      "dim": 4096,
+      "dominance_raw": 0.9508366440456882,
+      "dominance_centered": 0.9508277395170256,
+      "dominance_rmsnormed": 0.9517944240132156,
+      "dominance_rmsnormed_scale_only": 0.9518069361293781,
+      "delta_centered": -8.904528662645461e-06,
+      "delta_normed": 0.000957779967527328,
+      "delta_normed_scale_only": 0.0009702920836898166
+    },
+    "pythia_1.4b": {
+      "dim": 2048,
+      "dominance_raw": 0.9773778941620948,
+      "dominance_centered": 0.9773778941620948,
+      "dominance_rmsnormed": 0.9737723375196813,
+      "dominance_rmsnormed_scale_only": 0.9737737725620402,
+      "delta_centered": 0.0,
+      "delta_normed": -0.0036055566424134655,
+      "delta_normed_scale_only": -0.0036041216000545218
+    }
+  },
+  "elapsed_sec": 96.6
+}

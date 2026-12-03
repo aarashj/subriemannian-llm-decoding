@@ -1,0 +1,23 @@
+{
+  "model": "mistralai/Mistral-7B-v0.1",
+  "slug": "mistral_7b",
+  "revision": "27d67f1b5f57dc0953326b2601d68371d40ea8da",
+  "generated_at_utc": "2026-11-05T00:14:31.942661+00:00",
+  "elapsed_sec": 464.0,
+  "T50": {
+    "n_basins": 5275,
+    "largest_basin": 16,
+    "share_singletons": 0.995829383886256,
+    "human_same_basin": 0.0032691609153650564,
+    "random_same_basin": 3.0005100867147417e-05,
+    "ratio": 108.95350526698148
+  },
+  "last": {
+    "n_basins": 1533,
+    "largest_basin": 427,
+    "share_singletons": 0.726027397260274,
+    "human_same_basin": 0.0446785325099891,
+    "random_same_basin": 0.017392956802656453,
+    "ratio": 2.568771544534928
+  }
+}

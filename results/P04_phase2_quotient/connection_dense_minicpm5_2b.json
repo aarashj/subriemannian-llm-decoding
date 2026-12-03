@@ -1,0 +1,26 @@
+{
+  "generated_at_utc": "2026-11-05T17:12:16.548609+00:00",
+  "script": "scripts/p04_connection_laplacian_dense.py",
+  "note": "dense eigvalsh (fixes the eigsh('SM') shift-invert artifact of the earlier runs)",
+  "slug": "minicpm5_2b",
+  "n": 5344,
+  "k": 22,
+  "sigma": 0.9566962122917175,
+  "n_edges": 92709,
+  "mu": [
+    0.012883041275561192,
+    0.013706860638059384,
+    0.020504717111592324,
+    0.023721603581586304,
+    0.04834843788447076
+  ],
+  "null_haar": {
+    "mu1_mean": 0.36024824502224995,
+    "mu1_sd": 5.8675499313989355e-05,
+    "mu1_p05": 0.36017466309887275,
+    "mu1_p95": 0.36034150316899743,
+    "mu2_mean": 0.3603838215526064,
+    "n": 15
+  },
+  "elapsed_sec": 2556.1
+}

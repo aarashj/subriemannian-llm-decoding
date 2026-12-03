@@ -1,0 +1,17 @@
+{
+  "generated_at_utc": "2026-11-05T09:40:19.593360+00:00",
+  "script": "scripts/p04_crossmodel_fisher.py",
+  "slug": "glm_edge_1.5b",
+  "n_points": 100,
+  "d": 2048,
+  "r_eff": {
+    "mean": 1.0000000011882981,
+    "median": 1.0000000004715088,
+    "p90": 1.0000000030159333
+  },
+  "lam1": {
+    "mean": 1879488265.9116316,
+    "median": 968549880.633882
+  },
+  "elapsed_sec": 58.8
+}

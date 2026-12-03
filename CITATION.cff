@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, formal verification, or paper, please cite it as below."
+title: "Sub-Riemannian Geometry of LLM Decoding: Non-Involutive Fisher Bundles and Bracket Steering"
+type: software
+authors:
+  - family-names: Jakfar
+    given-names: Arash
+    email: arash.jakfar@gmail.com
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-03"
+repository-code: "https://github.com/aarashj/subriemannian-llm-decoding"
+url: "https://github.com/aarashj/subriemannian-llm-decoding"
+abstract: >-
+  Accompanying code, formal Lean 4 kernel proofs, and verified JSON result files
+  for the study on the sub-Riemannian geometry of LLM decoding manifolds,
+  holonomy torsion across 13 model families, MoE routing chambers, and the
+  zero-cost Act-CAA bracket steering channel.
+keywords:
+  - large-language-models
+  - sub-riemannian-geometry
+  - decoding
+  - mechanistic-interpretability
+  - lean4
+  - activation-steering
+preferred-citation:
+  type: article
+  title: "Sub-Riemannian Geometry of LLM Decoding: Non-Involutive Fisher Bundles and Bracket Steering"
+  authors:
+    - family-names: Jakfar
+      given-names: Arash
+      email: arash.jakfar@gmail.com
+  year: 2026

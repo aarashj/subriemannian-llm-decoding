@@ -1,0 +1,40 @@
+{
+  "generated_at_utc": "2026-11-05T21:15:24.392153+00:00",
+  "script": "scripts/p04_branch_vs_sampling_pareto.py",
+  "spec": "Argon Hebel 1 (C28): dual active branching (t=0 impulse, T=0 rollout) vs temperature/nucleus sampling - diversity (pairwise Hamming) vs quality (base-model NLL)",
+  "slug": "minicpm5_2b",
+  "model": "openbmb/MiniCPM5-2B",
+  "n_prompts": 100,
+  "alpha": 0.02,
+  "results": {
+    "dual_active4": {
+      "diversity": 0.8537666666666666,
+      "nll": 2.707900207042694
+    },
+    "temp_0.6": {
+      "diversity": 0.9529333333333333,
+      "nll": 3.25070614695549
+    },
+    "temp_0.8": {
+      "diversity": 0.9779333333333334,
+      "nll": 3.57507568359375
+    },
+    "temp_1.0": {
+      "diversity": 0.9828666666666667,
+      "nll": 3.966295909881592
+    },
+    "temp_1.2": {
+      "diversity": 0.9850333333333333,
+      "nll": 4.306007118225097
+    },
+    "nucleus_p0.9_T0.8": {
+      "diversity": 0.9732,
+      "nll": 3.5015059304237366
+    },
+    "nucleus_p0.9_T1.0": {
+      "diversity": 0.9809333333333333,
+      "nll": 3.7913365244865416
+    }
+  },
+  "elapsed_sec": 974.6
+}

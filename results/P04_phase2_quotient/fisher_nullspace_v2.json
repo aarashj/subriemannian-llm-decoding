@@ -1,0 +1,63 @@
+{
+  "generated_at_utc": "2026-11-05T10:03:57.874953+00:00",
+  "script": "scripts/p04_fisher_nullspace_v2.py",
+  "projector": "P = I - hh^T with ||h|| = 1 (unit tangent projection; v2 fix of the P-bug in v1)",
+  "predecessor": "fisher_nullspace.json (v1, P-bug contaminated - kept as evidence)",
+  "hypothesis": "Argon/FishBack diagnosis: Euclidean within/between dominated by the behavioural nullspace",
+  "top6_basins": {
+    "3": {
+      "n": 200,
+      "r_eff": 362.1380830080489,
+      "lam_top1": 0.00036073062422597025,
+      "lam_last": 2.651092563051007e-08
+    },
+    "18": {
+      "n": 60,
+      "r_eff": 362.0412084217716,
+      "lam_top1": 0.0003607547404097149,
+      "lam_last": 2.7107808303626493e-08
+    },
+    "102": {
+      "n": 51,
+      "r_eff": 362.10336385668734,
+      "lam_top1": 0.0003607447771349124,
+      "lam_last": 2.7348521008023283e-08
+    },
+    "105": {
+      "n": 10,
+      "r_eff": 362.2535792370542,
+      "lam_top1": 0.0003604372763618683,
+      "lam_last": 2.2448616396355076e-08
+    },
+    "762": {
+      "n": 8,
+      "r_eff": 361.6532061332375,
+      "lam_top1": 0.0003611339577237251,
+      "lam_last": 2.3199559100817138e-08
+    },
+    "121": {
+      "n": 8,
+      "r_eff": 361.92145455526105,
+      "lam_top1": 0.00036085034300139466,
+      "lam_last": 2.4849403102172263e-08
+    }
+  },
+  "global": {
+    "r_eff": 362.1095089479279,
+    "lam_top1": 0.00036073534314569864,
+    "lam_last": 2.7169285964393e-08,
+    "d": 2048
+  },
+  "separation": {
+    "mahalanobis_within_lt_between": 0.5053066875,
+    "euclidean_within_lt_between_reference": 0.5229
+  },
+  "axis_angles": {
+    "cos_lda_vs_active_rank2": 0.021168439556619296,
+    "cos_md_vs_active_rank2": 0.04120876048862693,
+    "cos_lda_vs_active_r_top": 0.4282145808486332,
+    "cos_md_vs_active_r_top": 0.3615874096251416,
+    "r_top": 362
+  },
+  "elapsed_sec": 36.5
+}

@@ -1,0 +1,19 @@
+{
+  "generated_at_utc": "2026-11-03T21:35:30.148807+00:00",
+  "script": "scripts/p04_phase2_gauge.py",
+  "status": "exploratory (G3-E counterprobe + K30 soft degeneracy; no forwards, model load only)",
+  "model": "openbmb/MiniCPM5-2B",
+  "revision": "f97400052a43d642bbc6e9975e2397e3ae6a6b52",
+  "exact_degeneracy": {
+    "residual_norm_Pim_1_minus_1": 0.06038829585131306,
+    "interpretation": "exact shift degeneracy (ell != {0}) iff residual ~ 0; generic expectation (1 notin im(W_U)) is residual ~ 1"
+  },
+  "soft_degeneracy": {
+    "q_min_singular_value": 9.059955091100436e-06,
+    "gap_to_next": 6.21690079092621e-06,
+    "q_max": 0.010599648774537415,
+    "condition_q": 1169.9449575582792,
+    "interpretation": "smallest singular value of the Fisher form = soft-gauge scale; directions below it are behaviourally nearly invisible"
+  },
+  "elapsed_sec": 30.2
+}

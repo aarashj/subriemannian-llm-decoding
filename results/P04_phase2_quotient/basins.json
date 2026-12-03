@@ -1,0 +1,75 @@
+{
+  "generated_at_utc": "2026-11-04T22:07:34.283917+00:00",
+  "script": "scripts/p04_phase2_basins.py",
+  "status": "exploratory; human pairs = validation score only; one model; greedy T=50",
+  "settings": {
+    "model": "openbmb/MiniCPM5-2B",
+    "revision": "f97400052a43d642bbc6e9975e2397e3ae6a6b52",
+    "t_gen": 50,
+    "batch": 32,
+    "seed": 20261103,
+    "n": 5344
+  },
+  "basins": {
+    "exact_T50": {
+      "n_basins": 4071,
+      "largest_basin": 1130,
+      "share_singletons": 0.9963154016212233,
+      "entropy": 6.99979345705929
+    },
+    "prefix_T10": {
+      "n_basins": 3994,
+      "largest_basin": 1130,
+      "share_singletons": 0.9784677015523285,
+      "entropy": 6.979167717399409
+    },
+    "last_token_attractor": {
+      "n_basins": 1313,
+      "largest_basin": 1285,
+      "share_singletons": 0.7143945163747144,
+      "entropy": 4.995588181575677
+    }
+  },
+  "same_basin_rates": {
+    "exact_T50": {
+      "human_same_basin": 0.09734834725753723,
+      "random_same_basin": 0.04515767680505686,
+      "ratio": 2.1557430351828004
+    },
+    "prefix_T10": {
+      "human_same_basin": 0.11442063203777697,
+      "random_same_basin": 0.04516767850534591,
+      "ratio": 2.5332413757823415
+    },
+    "last_token": {
+      "human_same_basin": 0.12422811478387213,
+      "random_same_basin": 0.06516107738315513,
+      "ratio": 1.906477298608732
+    }
+  },
+  "elapsed_sec": 523.0,
+  "estimate_log": [
+    {
+      "id": "time_gen",
+      "quantity": "greedy T=50 for 5344 prompts, 2 GPUs (s)",
+      "derivation": "n*(L+50)*2*P/(eta*2*23.7e12), P=2.5e9, eta~0.15",
+      "expected": 600.0,
+      "band_low": 120.0,
+      "band_high": 1800.0,
+      "actual": 600.0,
+      "ratio": null,
+      "lesson": "closure below"
+    },
+    {
+      "id": "mem_model",
+      "quantity": "2B bf16 replica VRAM (GB)",
+      "derivation": "2.5e9*2 B + activations",
+      "expected": 8.0,
+      "band_low": 5.0,
+      "band_high": 16.0,
+      "actual": null,
+      "ratio": null,
+      "lesson": "closure below"
+    }
+  ]
+}

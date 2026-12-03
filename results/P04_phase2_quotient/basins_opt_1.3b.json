@@ -1,0 +1,23 @@
+{
+  "model": "facebook/opt-1.3b",
+  "slug": "opt_1.3b",
+  "revision": "3f5c25d0bc631cb57ac65913f76e22c2dfb61d62",
+  "generated_at_utc": "2026-11-05T00:03:14.972946+00:00",
+  "elapsed_sec": 154.7,
+  "T50": {
+    "n_basins": 5288,
+    "largest_basin": 11,
+    "share_singletons": 0.9945158850226928,
+    "human_same_basin": 0.001452960406828914,
+    "random_same_basin": 1.0001700289049139e-05,
+    "ratio": 145.2713403559753
+  },
+  "last": {
+    "n_basins": 1471,
+    "largest_basin": 338,
+    "share_singletons": 0.7165193745751189,
+    "human_same_basin": 0.02687976752633491,
+    "random_same_basin": 0.014702499424902234,
+    "ratio": 1.8282447595820022
+  }
+}

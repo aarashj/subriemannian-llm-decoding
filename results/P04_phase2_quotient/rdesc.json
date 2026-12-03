@@ -1,0 +1,24 @@
+{
+  "generated_at_utc": "2026-11-03T21:39:13.094771+00:00",
+  "script": "scripts/p04_phase2_rdesc.py",
+  "prereg": "PREREG-P04-20261103 portfolio (R-Desc)",
+  "settings": {
+    "knn_k": 15,
+    "q": 16,
+    "n_shuffle": 10,
+    "k_max": 100,
+    "seed": 20261103
+  },
+  "n_edges_directed": 91808,
+  "spectrum": {
+    "real_lam1": 0.6348230035875312,
+    "real_lam10": 0.6698171266839962,
+    "real_lam100": 0.7151420798994875,
+    "shuffle_lam1_mean": 0.6589505527619648,
+    "shuffle_lam1_q05": 0.6466905968079765,
+    "shuffle_lam1_min": 0.6449271864671309,
+    "r_desc_invariant_directions_detected": true
+  },
+  "status": "exploratory (round 2 candidate test); one model (MiniCPM5-2B); human labels unused; falsification criterion = real lam1 below the 5th percentile of shuffled-transport lam1",
+  "elapsed_sec": 82.1
+}

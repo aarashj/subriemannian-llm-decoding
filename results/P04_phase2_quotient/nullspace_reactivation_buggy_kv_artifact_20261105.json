@@ -1,0 +1,17 @@
+{
+  "generated_at_utc": "2026-11-05T22:59:01.552026+00:00",
+  "script": "scripts/p04_nullspace_reactivation.py",
+  "spec": "blind spot 2: does a 1-step-dead nullspace direction change the t+1 distribution via the KV cache? (same emitted token held fixed)",
+  "n_prompts": 50,
+  "n_steps": 49,
+  "eps": 0.05,
+  "r_act": 8,
+  "kl_reactivation": {
+    "median": 0.0,
+    "mean": 0.0,
+    "p90": 0.0,
+    "frac_gt_0.01": 0.0
+  },
+  "same_token_sanity": null,
+  "elapsed_sec": 69.4
+}

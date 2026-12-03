@@ -1,0 +1,84 @@
+{
+  "generated_at_utc": "2026-11-15T00:03:06.700300+00:00",
+  "script": "scripts/p04_fisher_nullspace_v3.py",
+  "protocol": "true cached p (fresh raw logits, softmax once, top-64 per point, renormalised); raw W_U (empirically verified unembedding, KL~2e-5); unit-norm tangent projection",
+  "predecessors": "fisher_nullspace.json (v1: P-bug + double-softmax) and fisher_nullspace_v2.json (v2: fixed P only, still double-softmax - void)",
+  "validation": [
+    {
+      "i": 3438,
+      "kl_raw_w_vs_cached": 0.001027917955070734,
+      "top10_agree": 1.0
+    },
+    {
+      "i": 463,
+      "kl_raw_w_vs_cached": 0.00036816211650148034,
+      "top10_agree": 1.0
+    },
+    {
+      "i": 4274,
+      "kl_raw_w_vs_cached": 0.0006622129585593939,
+      "top10_agree": 1.0
+    }
+  ],
+  "m_top": 64,
+  "top6_basins": {
+    "3": {
+      "n": 200,
+      "r_eff": 22.247490843778774,
+      "lam_top1": 0.04773249520401314,
+      "lam_last": -1.0253140933608511e-10
+    },
+    "18": {
+      "n": 60,
+      "r_eff": 17.294869941913845,
+      "lam_top1": 0.049270525352553995,
+      "lam_last": -4.88229566081807e-10
+    },
+    "102": {
+      "n": 51,
+      "r_eff": 24.285988118125037,
+      "lam_top1": 0.04738961212678931,
+      "lam_last": -3.057076285341824e-10
+    },
+    "105": {
+      "n": 10,
+      "r_eff": 21.625617403715104,
+      "lam_top1": 0.046433868944410525,
+      "lam_last": -1.1732969603076717e-09
+    },
+    "762": {
+      "n": 8,
+      "r_eff": 15.556396087029178,
+      "lam_top1": 0.06182876309503636,
+      "lam_last": -1.1190288976917722e-09
+    },
+    "121": {
+      "n": 8,
+      "r_eff": 20.150005402882666,
+      "lam_top1": 0.04674139725362374,
+      "lam_last": -1.0811259958403626e-09
+    }
+  },
+  "global": {
+    "r_eff": 22.163200589181677,
+    "lam_top1": 0.046918876854256185,
+    "lam_last": -3.956446563569352e-11,
+    "d": 2048
+  },
+  "sanity": {
+    "cos_top_eig_vs_mean_state_dir": 0.024858213030456103,
+    "note": "must be << 1 (P-bug would give ~1)"
+  },
+  "separation": {
+    "mahalanobis_within_lt_between": 0.5248628125,
+    "euclidean_within_lt_between_reference": 0.5229
+  },
+  "axis_angles": {
+    "cos_lda_vs_active_rank2": 0.01282469227975622,
+    "cos_md_vs_active_rank2": 0.03143367515187562,
+    "cos_lda_vs_active_r_top": 0.08193408112637138,
+    "cos_md_vs_active_r_top": 0.0888514754365727,
+    "r_top": 22
+  },
+  "elapsed_sec": 42.0
+}

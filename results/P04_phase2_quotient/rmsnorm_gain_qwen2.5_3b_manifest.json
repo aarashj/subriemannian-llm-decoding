@@ -1,0 +1,12 @@
+{
+  "generated_at_utc": "2026-11-05",
+  "source": "<HF_HOME>/hub/models--Qwen--Qwen2.5-3B/snapshots/3aab1f1954e9cc14eb9509a215f9e5ca08227a9b",
+  "snapshot_revision": "3aab1f1954e9cc14eb9509a215f9e5ca08227a9b",
+  "tensor": "model.norm.weight",
+  "shape": [
+    2048
+  ],
+  "variant_decision": "gain",
+  "kl_raw_median": 7.1016006576047666,
+  "kl_gain_median": 6.707930395960094
+}

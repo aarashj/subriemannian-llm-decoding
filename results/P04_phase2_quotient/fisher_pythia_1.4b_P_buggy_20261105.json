@@ -1,0 +1,17 @@
+{
+  "generated_at_utc": "2026-11-05T09:40:05.125021+00:00",
+  "script": "scripts/p04_crossmodel_fisher.py",
+  "slug": "pythia_1.4b",
+  "n_points": 100,
+  "d": 2048,
+  "r_eff": {
+    "mean": 1.000000000169659,
+    "median": 1.0000000001584661,
+    "p90": 1.0000000002582465
+  },
+  "lam1": {
+    "mean": 4988225219.643378,
+    "median": 5012075834.322403
+  },
+  "elapsed_sec": 64.5
+}

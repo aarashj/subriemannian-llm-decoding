@@ -1,0 +1,16 @@
+# Pinned reference environment (Python 3.13, transformers==5.20.2).
+# For CUDA PyTorch wheels, pass --extra-index-url https://download.pytorch.org/whl/cu126 (or CPU: /whl/cpu).
+accelerate==1.15.0
+datasets==5.1.0
+huggingface-hub==2.3.0
+matplotlib==3.11.2
+networkx==3.7
+numpy==2.5.4
+psutil==7.2.2
+pyyaml==6.0.3
+requests==2.34.2
+ripser==0.6.15
+safetensors==0.8.0
+scipy==1.18.1
+torch==2.14.1
+transformers==5.20.2

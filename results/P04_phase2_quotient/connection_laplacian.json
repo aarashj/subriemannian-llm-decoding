@@ -1,0 +1,45 @@
+{
+  "generated_at_utc": "2026-11-05T13:41:12.965605+00:00",
+  "script": "scripts/p04_connection_laplacian.py",
+  "spec": "Argon B1: k-NN over d_FR, sigma = median r_k, tangential transport (B1.4), Polar O(2), D^{-1/2} L_conn D^{-1/2}, smallest eigenvalues",
+  "n": 5344,
+  "k_sweep": [
+    16,
+    22,
+    32
+  ],
+  "real": {
+    "16": {
+      "mu1": 0.011657874754145833,
+      "mu2": 0.012430967620640401,
+      "mu3": 0.014173434522247112,
+      "gap_mu3_mu2": 1.140171461690039
+    },
+    "22": {
+      "mu1": 0.012883041275561493,
+      "mu2": 0.013706860638058926,
+      "mu3": 0.020504717111589226,
+      "gap_mu3_mu2": 1.4959455453027037
+    },
+    "32": {
+      "mu1": 0.014223373562955877,
+      "mu2": 0.015625414185165273,
+      "mu3": 0.026766187714668856,
+      "gap_mu3_mu2": 1.7129906060397813
+    }
+  },
+  "null_haar_k22": {
+    "mu1_mean": 0.360243428047685,
+    "mu1_p05": 0.3601638340000918,
+    "mu1_p95": 0.3603381299363534,
+    "mu2_mean": 0.36037471702390467,
+    "n": 20
+  },
+  "triangle_holonomy_curvature": {
+    "mean": 0.1383923638887035,
+    "median": 7.242004117174712e-05,
+    "n_triangles": 5000
+  },
+  "decision": "involutive: mu1~1e-4..1e-3; frustrated (tau_rel=0.55): mu1~0.08-0.25; Haar null ~0.58; 0 < mu1 << null => no smooth foliation + coherent local holonomy",
+  "elapsed_sec": 225.7
+}

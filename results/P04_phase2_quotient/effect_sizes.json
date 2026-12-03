@@ -1,0 +1,50 @@
+{
+  "C12": {
+    "effect_size": "mean per-point r_eff across 11 families: 8.59 (range 5.07-12.64; d 896-4096 => active fraction 0.4-3%)",
+    "ci95": "bootstrap 95% CI of family means: [7.02, 10.11] (n=11 families)",
+    "effective_n": 11
+  },
+  "C13": {
+    "effect_size": "nextflip ratio local_md/md = 30x and active_pos/md = 60x at alpha=0.01 (14-60x across doses, shard0)",
+    "ci95": "Wilson 95% CIs (n=200, alpha=0.01): md 0.010 [0.003, 0.036]; local_md 0.305 [0.245, 0.372]; active_pos 0.600 [0.531, 0.665]; active_neg 0.095 [0.062, 0.144]; rand 0.000 [0.000, 0.019]",
+    "effective_n": 400
+  },
+  "C14": {
+    "effect_size": "median tau_rel = 0.554 vs exactly-involutive top-3 null (tau_abs = 0.0) and linear-field null 0.707",
+    "ci95": "percentile 95% interval of per-point tau_rel: [0.130, 0.920] (n=200)",
+    "effective_n": 200
+  },
+  "C15": {
+    "shard0": {
+      "mean_diff_descend_minus_ascend": -0.36424231777404203,
+      "ci95_descend_minus_ascend": [
+        -0.6706975586706208,
+        -0.05778707687746332
+      ],
+      "mean_diff_descend_minus_baseline": -0.047241399575432295,
+      "ci95_descend_minus_baseline": [
+        -0.332040854747061,
+        0.23755805559619644
+      ],
+      "n": 100
+    },
+    "shard1": {
+      "mean_diff_descend_minus_ascend": -0.33037389661980343,
+      "ci95_descend_minus_ascend": [
+        -0.6177568448786127,
+        -0.04299094836099415
+      ],
+      "mean_diff_descend_minus_baseline": -0.29067340539850195,
+      "ci95_descend_minus_baseline": [
+        -0.6028896551021424,
+        0.02154284430513853
+      ],
+      "n": 100
+    }
+  },
+  "C16": {
+    "effect_size": "mean last-token same-basin ratio (human/random) = 1.99 across 12 families (range 1.53-2.57; chance = 1.0)",
+    "ci95": "bootstrap 95% CI: [1.85, 2.14] (n=12 families)",
+    "effective_n": 12
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "generated_at_utc": "2026-11-05T14:24:37.351454+00:00",
+  "script": "scripts/p04_crossmodel_steering.py",
+  "slug": "mistral_7b",
+  "model": "mistralai/Mistral-7B-v0.1",
+  "revision": null,
+  "n_prompts": 200,
+  "alphas": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "results": {
+    "0.005": {
+      "alpha": 0.005,
+      "rand_nextflip": 0.01,
+      "rand_trajflip": 0.01,
+      "md_nextflip": 0.0,
+      "md_trajflip": 0.0,
+      "local_md_nextflip": 0.08,
+      "local_md_trajflip": 0.08,
+      "active_pos_nextflip": 0.13,
+      "active_pos_trajflip": 0.13,
+      "active_neg_nextflip": 0.07,
+      "active_neg_trajflip": 0.07,
+      "v3_pos_nextflip": 0.02,
+      "v3_pos_trajflip": 0.02,
+      "v3_neg_nextflip": 0.01,
+      "v3_neg_trajflip": 0.01
+    },
+    "0.01": {
+      "alpha": 0.01,
+      "rand_nextflip": 0.015,
+      "rand_trajflip": 0.015,
+      "md_nextflip": 0.015,
+      "md_trajflip": 0.015,
+      "local_md_nextflip": 0.16,
+      "local_md_trajflip": 0.16,
+      "active_pos_nextflip": 0.295,
+      "active_pos_trajflip": 0.295,
+      "active_neg_nextflip": 0.07,
+      "active_neg_trajflip": 0.07,
+      "v3_pos_nextflip": 0.025,
+      "v3_pos_trajflip": 0.025,
+      "v3_neg_nextflip": 0.025,
+      "v3_neg_trajflip": 0.025
+    },
+    "0.02": {
+      "alpha": 0.02,
+      "rand_nextflip": 0.015,
+      "rand_trajflip": 0.015,
+      "md_nextflip": 0.025,
+      "md_trajflip": 0.025,
+      "local_md_nextflip": 0.345,
+      "local_md_trajflip": 0.345,
+      "active_pos_nextflip": 0.595,
+      "active_pos_trajflip": 0.595,
+      "active_neg_nextflip": 0.07,
+      "active_neg_trajflip": 0.07,
+      "v3_pos_nextflip": 0.04,
+      "v3_pos_trajflip": 0.04,
+      "v3_neg_nextflip": 0.085,
+      "v3_neg_trajflip": 0.085
+    },
+    "0.05": {
+      "alpha": 0.05,
+      "rand_nextflip": 0.015,
+      "rand_trajflip": 0.015,
+      "md_nextflip": 0.055,
+      "md_trajflip": 0.055,
+      "local_md_nextflip": 0.695,
+      "local_md_trajflip": 0.695,
+      "active_pos_nextflip": 0.94,
+      "active_pos_trajflip": 0.94,
+      "active_neg_nextflip": 0.07,
+      "active_neg_trajflip": 0.07,
+      "v3_pos_nextflip": 0.25,
+      "v3_pos_trajflip": 0.25,
+      "v3_neg_nextflip": 0.385,
+      "v3_neg_trajflip": 0.385
+    }
+  },
+  "branching_at_alpha_0.01": {
+    "distinct_first_tokens_across_4_channels": {
+      "mean": 1.385,
+      "frac_ge_3": 0.025,
+      "frac_ge_4": 0.005
+    },
+    "channels": [
+      "active_pos",
+      "v3_pos",
+      "v3_neg",
+      "local_md"
+    ]
+  },
+  "elapsed_sec": 406.7
+}

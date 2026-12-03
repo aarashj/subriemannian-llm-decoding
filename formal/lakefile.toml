@@ -1,0 +1,6 @@
+name = "subriemannian_llm_decoding"
+version = "0.1.0"
+defaultTargets = ["P04_SubRiemannian"]
+
+[[lean_lib]]
+name = "P04_SubRiemannian"

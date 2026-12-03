@@ -1,0 +1,122 @@
+{
+  "generated_at_utc": "2026-11-04T21:11:01.276909+00:00",
+  "script": "scripts/p04_crossmodel_hlast.py",
+  "status": "hlast (final layer, last token); human pairs = validation score only",
+  "seed": 20261103,
+  "threshold": 0.75,
+  "n_present": 12,
+  "n_pass": 10,
+  "verdict_rule": ">= 8/12 with dominance >= 0.75",
+  "verdict": "UNIVERSAL",
+  "results": {
+    "minicpm5_2b": {
+      "dim": 0,
+      "mean_norm": 223.5332794189453,
+      "median_norm": 224.32249450683594,
+      "median_d_human": 66.37244415283203,
+      "median_d_random": 136.72268676757812,
+      "dominance_P_human_lt_random": 0.9528607658434517,
+      "passes_threshold_075": true
+    },
+    "qwen2.5_0.5b": {
+      "dim": 0,
+      "mean_norm": 307.4167785644531,
+      "median_norm": 308.0497131347656,
+      "median_d_human": 67.62783813476562,
+      "median_d_random": 152.7943878173828,
+      "dominance_P_human_lt_random": 0.9632159661112604,
+      "passes_threshold_075": true
+    },
+    "qwen2.5_1.5b": {
+      "dim": 0,
+      "mean_norm": 185.14610290527344,
+      "median_norm": 186.1604766845703,
+      "median_d_human": 35.19607925415039,
+      "median_d_random": 78.90111541748047,
+      "dominance_P_human_lt_random": 0.9517880371664635,
+      "passes_threshold_075": true
+    },
+    "glm_edge_1.5b": {
+      "dim": 0,
+      "mean_norm": 148.1485595703125,
+      "median_norm": 143.97862243652344,
+      "median_d_human": 132.0081329345703,
+      "median_d_random": 171.52191162109375,
+      "dominance_P_human_lt_random": 0.6803192576156036,
+      "passes_threshold_075": false
+    },
+    "tinyllama_1.1b": {
+      "dim": 0,
+      "mean_norm": 77.10956573486328,
+      "median_norm": 76.36697387695312,
+      "median_d_human": 35.628273010253906,
+      "median_d_random": 57.19093322753906,
+      "dominance_P_human_lt_random": 0.859148412658412,
+      "passes_threshold_075": true
+    },
+    "ds_r1_llama_8b": {
+      "dim": 0,
+      "mean_norm": 136.529052734375,
+      "median_norm": 136.87722778320312,
+      "median_d_human": 73.56403350830078,
+      "median_d_random": 131.54725646972656,
+      "dominance_P_human_lt_random": 0.9671421729779788,
+      "passes_threshold_075": true
+    },
+    "smollm2_1.7b": {
+      "dim": 0,
+      "mean_norm": 81.31755828857422,
+      "median_norm": 81.488525390625,
+      "median_d_human": 18.25371551513672,
+      "median_d_random": 46.42793655395508,
+      "dominance_P_human_lt_random": 0.9441711411317694,
+      "passes_threshold_075": true
+    },
+    "opt_1.3b": {
+      "dim": 0,
+      "mean_norm": 44.944618225097656,
+      "median_norm": 44.939308166503906,
+      "median_d_human": 18.14748764038086,
+      "median_d_random": 41.53001403808594,
+      "dominance_P_human_lt_random": 0.9841269710365836,
+      "passes_threshold_075": true
+    },
+    "gpt2_medium": {
+      "dim": 0,
+      "mean_norm": 190.36366271972656,
+      "median_norm": 194.70758056640625,
+      "median_d_human": 43.16904067993164,
+      "median_d_random": 93.2601318359375,
+      "dominance_P_human_lt_random": 0.7105197240595922,
+      "passes_threshold_075": false
+    },
+    "mistral_7b": {
+      "dim": 0,
+      "mean_norm": 373.2493591308594,
+      "median_norm": 375.0288391113281,
+      "median_d_human": 145.0403289794922,
+      "median_d_random": 300.2578430175781,
+      "dominance_P_human_lt_random": 0.9508366440456882,
+      "passes_threshold_075": true
+    },
+    "qwen2.5_3b": {
+      "dim": 0,
+      "mean_norm": 161.04519653320312,
+      "median_norm": 162.44798278808594,
+      "median_d_human": 36.43950653076172,
+      "median_d_random": 78.56159973144531,
+      "dominance_P_human_lt_random": 0.9529030723454008,
+      "passes_threshold_075": true
+    },
+    "pythia_1.4b": {
+      "dim": 0,
+      "mean_norm": 103.30223083496094,
+      "median_norm": 103.46337890625,
+      "median_d_human": 33.64897537231445,
+      "median_d_random": 72.66188049316406,
+      "dominance_P_human_lt_random": 0.9773778941620948,
+      "passes_threshold_075": true
+    }
+  },
+  "elapsed_sec": 12.6
+}

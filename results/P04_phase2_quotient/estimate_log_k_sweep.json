@@ -1,0 +1,21 @@
+{
+  "run": "p04_phase2_k_sweep",
+  "estimates": [
+    {
+      "id": "mem_block",
+      "quantity": "y block 1024x130560 f16 on GPU",
+      "derivation": "1024*V*2 B",
+      "expected": 267386880,
+      "band_low": 133693440,
+      "band_high": 534773760
+    },
+    {
+      "id": "time_per_k10k",
+      "quantity": "softmax accumulation K=10000 (s)",
+      "derivation": "n*V exp/sum on 2 GPUs, ~0.7 TFLOP",
+      "expected": 15.0,
+      "band_low": 3.0,
+      "band_high": 90.0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "generated_at_utc": "2026-11-05T12:09:21.793198+00:00",
+  "script": "scripts/p04_fisher_distance.py",
+  "protocol": "D_fr = 2 arccos(sum sqrt(p_i p_j)) from cached raw logits (softmax once); D_euc on raw pre-norm hlast; N=5344; Spearman on 4000 subsampled pairs",
+  "spearman_fr_across_model_pairs": {
+    "mean": 0.42358273583755734,
+    "min": -0.01602393906399619,
+    "max": 0.7591804599487787
+  },
+  "spearman_euc_across_model_pairs": {
+    "mean": 0.35206085798391723,
+    "min": 0.0029982363748897733,
+    "max": 0.7210504564406535
+  },
+  "null_shuffled_fr_spearman": {
+    "mean": -0.0006598877859304863,
+    "p95": 0.025474470195279358
+  },
+  "n_model_pairs": 66,
+  "elapsed_sec": 69.5
+}

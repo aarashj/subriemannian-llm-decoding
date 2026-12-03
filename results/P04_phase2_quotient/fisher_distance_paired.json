@@ -1,0 +1,20 @@
+{
+  "generated_at_utc": "2026-11-05T14:35:14.909616+00:00",
+  "script": "scripts/p04_fisher_distance_paired.py",
+  "n_models": 12,
+  "n_model_pairs": 66,
+  "spearman_fr_mean": 0.42358273583755734,
+  "spearman_euc_mean": 0.35206085798391723,
+  "paired_diff_mean": 0.07152187785364007,
+  "paired_diff_t_ci95": [
+    0.021872729209928027,
+    0.12117102649735212
+  ],
+  "paired_diff_cluster_bootstrap_ci95": [
+    -0.03638055291159839,
+    0.23586607750701125
+  ],
+  "frac_pairs_fr_gt_euc": 0.5606060606060606,
+  "note": "cluster bootstrap resamples the 12 model NODES (effective n = 12), not the 66 pairs",
+  "elapsed_sec": 117.6
+}

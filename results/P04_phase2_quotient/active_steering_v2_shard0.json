@@ -1,0 +1,77 @@
+{
+  "generated_at_utc": "2026-11-05T11:02:09.731503+00:00",
+  "script": "scripts/p04_active_steering_v2.py",
+  "predecessor": "active_steering_shard<shard>.json (v1: P-bug + double-softmax + bf16 hook + lam=alpha*127 + persistent injection - void)",
+  "fixes": [
+    "unit-norm tangent projection",
+    "true p (fresh raw logits, softmax once)",
+    "float32 hook",
+    "per-prompt lam = alpha*||h_last||",
+    "single-step injection at t=0 (prereg T1)"
+  ],
+  "model": "openbmb/MiniCPM5-2B",
+  "revision": "f97400052a43d642bbc6e9975e2397e3ae6a6b52",
+  "n_prompts": 200,
+  "alphas": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "results": {
+    "0.005": {
+      "alpha": 0.005,
+      "rand_nextflip": 0.0,
+      "rand_trajflip": 0.0,
+      "md_nextflip": 0.005,
+      "md_trajflip": 0.005,
+      "local_md_nextflip": 0.14,
+      "local_md_trajflip": 0.14,
+      "active_pos_nextflip": 0.26,
+      "active_pos_trajflip": 0.26,
+      "active_neg_nextflip": 0.08,
+      "active_neg_trajflip": 0.08
+    },
+    "0.01": {
+      "alpha": 0.01,
+      "rand_nextflip": 0.0,
+      "rand_trajflip": 0.0,
+      "md_nextflip": 0.01,
+      "md_trajflip": 0.01,
+      "local_md_nextflip": 0.305,
+      "local_md_trajflip": 0.305,
+      "active_pos_nextflip": 0.6,
+      "active_pos_trajflip": 0.6,
+      "active_neg_nextflip": 0.095,
+      "active_neg_trajflip": 0.095
+    },
+    "0.02": {
+      "alpha": 0.02,
+      "rand_nextflip": 0.015,
+      "rand_trajflip": 0.015,
+      "md_nextflip": 0.015,
+      "md_trajflip": 0.015,
+      "local_md_nextflip": 0.525,
+      "local_md_trajflip": 0.525,
+      "active_pos_nextflip": 0.87,
+      "active_pos_trajflip": 0.87,
+      "active_neg_nextflip": 0.095,
+      "active_neg_trajflip": 0.095
+    },
+    "0.05": {
+      "alpha": 0.05,
+      "rand_nextflip": 0.06,
+      "rand_trajflip": 0.06,
+      "md_nextflip": 0.05,
+      "md_trajflip": 0.05,
+      "local_md_nextflip": 0.69,
+      "local_md_trajflip": 0.69,
+      "active_pos_nextflip": 0.94,
+      "active_pos_trajflip": 0.94,
+      "active_neg_nextflip": 0.095,
+      "active_neg_trajflip": 0.095
+    }
+  },
+  "prediction": "local_md/active must beat md by 4x-17x (Argon section A, prereg T1)",
+  "elapsed_sec": 174.0
+}

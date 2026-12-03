@@ -1,0 +1,25 @@
+{
+  "generated_at_utc": "2026-11-04T23:08:11.102825+00:00",
+  "script": "scripts/p04_steering_batched.py",
+  "model": "openbmb/MiniCPM5-2B",
+  "revision": "f97400052a43d642bbc6e9975e2397e3ae6a6b52",
+  "basin": "T50",
+  "n_prompts": 300,
+  "alpha": 0.1,
+  "lam_absolute": 12.700000000000001,
+  "basin_flip_rates": {
+    "lda_pos": 0.7233333333333334,
+    "lda_neg": 0.76,
+    "md_pos": 0.7066666666666667,
+    "md_neg": 0.7533333333333333,
+    "rand_pos": 0.8366666666666667,
+    "rand_neg": 0.7666666666666667
+  },
+  "lda_mean": 0.7416666666666667,
+  "md_mean": 0.73,
+  "rand_mean": 0.8016666666666667,
+  "ratio_lda_over_rand": 0.9251559251547711,
+  "ratio_md_over_rand": 0.9106029106017747,
+  "verdict": "NO_AXIS_EFFECTIVE",
+  "elapsed_sec": 60.0
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "minicpm5_2b",
+  "k": 4,
+  "fix_note": "C10 resolved: PCA-subspace + Ledoit-Wolf-style shrinkage (alpha=0.05) + QR orthonormal axes + 50/50 out-of-sample evaluation",
+  "generated_at_utc": "2026-11-14T23:39:24.521679+00:00",
+  "T50": {
+    "n_basins_used": 15,
+    "n_points_used": 1288,
+    "pca_subspace_dim": 128,
+    "pca_subspace_dim_oos": 128,
+    "top_eigenvalues": [
+      0.3287970717631171,
+      0.3023809748632468,
+      0.1920029634325139,
+      0.18731949068698336
+    ],
+    "eigenvalue_ratio_top1": 1.7552742138966582,
+    "dominance_shell": 0.9483924835329525,
+    "dominance_projection": 0.8404138983322043,
+    "dominance_random_dirs_mean": 0.8552373097033469,
+    "delta_projection_vs_shell": -0.10797858520074821,
+    "delta_projection_vs_random": -0.014823411371142625,
+    "oos_test_dominance_shell": 0.9498642211313026,
+    "oos_test_dominance_projection": 0.8579733328968038,
+    "oos_test_dominance_random_dirs_mean": 0.8555819635703992,
+    "oos_delta_projection_vs_random": 0.002391369326404602,
+    "n_human_pairs_test": 1320
+  },
+  "last": {
+    "n_basins_used": 375,
+    "n_points_used": 4406,
+    "pca_subspace_dim": 128,
+    "pca_subspace_dim_oos": 128,
+    "top_eigenvalues": [
+      0.39848540859324716,
+      0.30001878171347973,
+      0.2766063511619594,
+      0.24485420023605992
+    ],
+    "eigenvalue_ratio_top1": 1.6274395465100207,
+    "dominance_shell": 0.9483924835329525,
+    "dominance_projection": 0.851080001435333,
+    "dominance_random_dirs_mean": 0.8521959928247738,
+    "delta_projection_vs_shell": -0.09731248209761945,
+    "delta_projection_vs_random": -0.0011159913894407403,
+    "oos_test_dominance_shell": 0.9498642211313026,
+    "oos_test_dominance_projection": 0.8371741716397686,
+    "oos_test_dominance_random_dirs_mean": 0.8522159329636171,
+    "oos_delta_projection_vs_random": -0.01504176132384849,
+    "n_human_pairs_test": 1320
+  },
+  "elapsed_sec": 24.8
+}

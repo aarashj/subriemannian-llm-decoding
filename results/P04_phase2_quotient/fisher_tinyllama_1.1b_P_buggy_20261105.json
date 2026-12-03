@@ -1,0 +1,17 @@
+{
+  "generated_at_utc": "2026-11-05T09:39:24.408467+00:00",
+  "script": "scripts/p04_crossmodel_fisher.py",
+  "slug": "tinyllama_1.1b",
+  "n_points": 100,
+  "d": 2048,
+  "r_eff": {
+    "mean": 1.0000000001854035,
+    "median": 1.0000000001542144,
+    "p90": 1.0000000003535718
+  },
+  "lam1": {
+    "mean": 7235053700.5132475,
+    "median": 6758850782.518297
+  },
+  "elapsed_sec": 63.7
+}

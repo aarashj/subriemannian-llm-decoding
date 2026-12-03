@@ -1,0 +1,590 @@
+{
+  "generated_at_utc": "2026-11-15T08:34:00.995107+00:00",
+  "prover": "Lean 4",
+  "lean_version": "4.35.0 (x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "source_file": "formal/P04_SubRiemannian.lean",
+  "command": "lean -j 1 -DwarningAsError=true formal/P04_SubRiemannian.lean",
+  "exit_code": 0,
+  "sorry_count": 0,
+  "custom_axiom_count": 0,
+  "total_verified_theorems": 58,
+  "note": "58 main theorems = 43 appendix (P04-L1..L16) + 7 future-work (P04-L17..L18) + 8 audit-closure (P04-L19a..h); helper lemmas not enumerated here.",
+  "verified_theorems": [
+    {
+      "id": "P04-L1a",
+      "lean_name": "P04SubRiemannian.p04_D017_radial_eigenvalue_verified",
+      "paper_anchor": "Deviation P04-D-017 / Section 3.3",
+      "statement": "radialEigenvalue(1) = 0 and radialEigenvalue(2048) = -4194303, with (-4194303)^2 = 17592177655809",
+      "axioms": []
+    },
+    {
+      "id": "P04-L1b",
+      "lean_name": "P04SubRiemannian.p04_L1_unit_projector_annihilates_radial",
+      "paper_anchor": "Section 3.3 (Unit-Norm Tangent Projector, radial annihilation)",
+      "statement": "At unit norm, the projector annihilates the radial direction: <h, P_h(h)> = 0 (projCoord hu hu 1 = 0)",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L1c",
+      "lean_name": "P04SubRiemannian.p04_L1_unit_projector_idempotent",
+      "paper_anchor": "Section 3.3 (Unit-Norm Tangent Projector, idempotence)",
+      "statement": "The projector is idempotent: <w, P_h(P_h(u))> = <w, P_h(u)> for every test direction w",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L1d",
+      "lean_name": "P04SubRiemannian.p04_L1_nonunit_radial_eigenvalue",
+      "paper_anchor": "Deviation P04-D-017 / Section 3.3",
+      "statement": "For unnormalized h with <h,h> = s: <w, P_h(h)> = (1-s)*<w,h> for every test direction w (radial eigenvalue 1-s)",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "id": "P04-L2a",
+      "lean_name": "P04SubRiemannian.p04_L2_fisher_symmetric",
+      "paper_anchor": "Section 3.3 (Pullback-Fisher symmetry)",
+      "statement": "The 3-token pullback-Fisher form is symmetric: G(u,v) = G(v,u) for all integer coordinates",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "id": "P04-L2b",
+      "lean_name": "P04SubRiemannian.p04_L2_fisher_psd",
+      "paper_anchor": "Section 3.3 (Pullback-Fisher PSD)",
+      "statement": "0 <= G(u,u) under the hypotheses p1 >= 0, p2 >= 0, p3 >= 0",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L2c",
+      "lean_name": "P04SubRiemannian.p04_L2_fisher_nullspace",
+      "paper_anchor": "Section 3.3 (Pullback-Fisher nullspace annihilation)",
+      "statement": "G(0, v) = 0 for all p and dv (the 3-token form vanishes on the zero direction)",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "id": "P04-L3a",
+      "lean_name": "P04SubRiemannian.p04_L3_three_token_subspace_decomposition",
+      "paper_anchor": "Appendix A Proposition 2 / Section 3.5",
+      "statement": "Under p1 + p2 + p3 = 1, with w_bar = p1*w1 + p2*w2 + p3*w3, e1 = w2 - w1, e2 = w3 - w1: w1 - w_bar = (-p2)*e1 + (-p3)*e2, w2 - w_bar = (1-p2)*e1 + (-p3)*e2, w3 - w_bar = (-p2)*e1 + (1-p3)*e2 (affine flatness of the top-3 rows)",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L3b",
+      "lean_name": "P04SubRiemannian.p04_L3_three_token_normal_in_fisher_kernel",
+      "paper_anchor": "Appendix A Proposition 2 / Section 3.5",
+      "statement": "Under p1 + p2 + p3 = 1 and n orthogonal to w2 - w1 and w3 - w1 (nw2 = nw1, nw3 = nw1): all three centered rows of n vanish, i.e. n is in the Fisher kernel for every p",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L4a",
+      "lean_name": "P04SubRiemannian.p04_L4_projector_O2_gauge_invariant",
+      "paper_anchor": "Appendix A Proposition 1 / Section 3.5",
+      "statement": "Under the three O(2) column conditions (a*a + c*c = 1, b*b + d*d = 1, a*b + c*d = 0), the rank-2 projector bilinear form is invariant under the frame rotation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L4b",
+      "lean_name": "P04SubRiemannian.p04_L4_torsion_properties",
+      "paper_anchor": "Appendix A Proposition 1 / Section 3.5",
+      "statement": "The coordinate torsion functional is skew-symmetric: frobeniusTorsionCoord(du_Pi_v, dv_Pi_u) = -frobeniusTorsionCoord(dv_Pi_u, du_Pi_v) and frobeniusTorsionCoord(du_Pi_v, du_Pi_v) = 0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L5",
+      "lean_name": "P04SubRiemannian.p04_L5_kato_spectral_perturbation",
+      "paper_anchor": "Appendix A Proposition 3 / Section 4.3",
+      "statement": "Under <v_a, v_3> = 0, the eigen-relation <v_a, G0 dv3> = lam_a * <v_a, dv3>, and the first-order equation <v_a, G0 dv3> - lam_3*<v_a, dv3> + <v_a, (dG) v3> = dlam_3 * <v_a, v3>: (lam_3 - lam_a) * <v_a, dv3> = <v_a, (dG) v3>. NOTE: only this SCALAR component identity is machine-checked; the sum formula over a, the 1/(lam_2 - lam_3) dominance, and the T_Frob-alignment step are hand-derived and NOT machine-checked",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L6a",
+      "lean_name": "P04SubRiemannian.p04_L6_naive_voronoi_collapse",
+      "paper_anchor": "Section 4.4 (Claim C24)",
+      "statement": "Under Delta_12 < Delta_1k, 0 <= lam, gain_k <= gain_2: shiftedLogitDiff(Delta_1k, lam, gain_k) < shiftedLogitDiff(Delta_12, lam, gain_2) (the nearest competitor dominates)",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L6b",
+      "lean_name": "P04SubRiemannian.p04_L6_dual_active_branching_selectivity",
+      "paper_anchor": "Section 4.4 (Claim C25)",
+      "statement": "Under 0 < Delta_1k, 0 < Delta_1m, Delta_1k < lam: 0 < lam, 0 < shiftedLogitDiff(Delta_1k, lam, 1), shiftedLogitDiff(Delta_1m, lam, 0) < 0, and shiftedLogitDiff(Delta_1m, lam, 0) < shiftedLogitDiff(Delta_1k, lam, 1). NOTE: the biorthogonality relation <w_m - w_1, u_k> = delta_{m,k} is NOT a hypothesis of this theorem; the dual-basis construction of C25 is a separate hand-derived step",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L7a",
+      "lean_name": "P04SubRiemannian.p04_L7_subriemannian_metric_hierarchy",
+      "paper_anchor": "Appendix A Proposition 4",
+      "statement": "For nested path classes (P_CC -> P_G -> P_FR) with d_FR a lower bound of P_FR, d_G a lower bound of P_G attained in P_G, and d_CC attained in P_CC: d_FR <= d_G and d_G <= d_CC",
+      "axioms": []
+    },
+    {
+      "id": "P04-L7b",
+      "lean_name": "P04SubRiemannian.p04_L7_involutive_equality",
+      "paper_anchor": "Appendix A Proposition 4",
+      "statement": "If the path classes coincide (P_CC <-> P_G, the involutivity hypothesis) and both distances are attained lower bounds: d_G = d_CC. NOTE: only this direction is machine-checked; the converse (d_G = d_CC iff involutive) is NOT proven",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L8a",
+      "lean_name": "TwoZone.p04_L8_ascend_descend_spread_identity",
+      "paper_anchor": "Appendix A Proposition 5 / Section 4.4",
+      "statement": "For all Delta, delta: ridgeDistSq(Delta + delta) - ridgeDistSq(Delta - delta) = 4 * (Delta * delta). NOTE: the product is strictly positive only when Delta > 0; at the ridge (Delta = 0) it is exactly 0",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L8b",
+      "lean_name": "TwoZone.p04_L8_interior_strict_entropy_gain",
+      "paper_anchor": "Appendix A Proposition 5 / Section 4.4",
+      "statement": "Under 0 < delta and delta <= Delta (basin interior): 0 <= Delta - delta and ridgeDistSq(Delta - delta) < ridgeDistSq(Delta) (a step toward the ridge strictly decreases squared ridge distance)",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L8c",
+      "lean_name": "TwoZone.p04_L8_boundary_ridge_overshoot",
+      "paper_anchor": "Appendix A Proposition 5 / Section 4.4",
+      "statement": "Under 0 < delta and 2 * Delta < delta (near-tie boundary): ridgeDistSq(Delta) < ridgeDistSq(Delta - delta) (the step overshoots the ridge)",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L8d",
+      "lean_name": "TwoZone.p04_L8_interior_gated_beats_dense",
+      "paper_anchor": "Appendix A Proposition 5 / Section 4.4",
+      "statement": "Under 0 < delta and 2 * Delta_bnd < delta: ridgeDistSq(Delta_int - delta) + ridgeDistSq(Delta_bnd) < ridgeDistSq(Delta_int - delta) + ridgeDistSq(Delta_bnd - delta) (interior gating beats applying the same step at the boundary). NOTE: a comparison against DENSE (unconditional) steering is NOT part of the theorem's hypotheses",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L1b2-NDim",
+      "lean_name": "NDim.P_vec_annihilates_radial",
+      "paper_anchor": "Section 3.3 (n-Dimensional radial annihilation)",
+      "statement": "For all n, h, u with <h,h>_n = 1: <h, P_vec h u>_n = 0",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L1c-NDim",
+      "lean_name": "NDim.P_vec_idempotent",
+      "paper_anchor": "Section 3.3 (n-Dimensional idempotence)",
+      "statement": "For all n, h, u with <h,h>_n = 1 and every coordinate i: P_vec h (P_vec h u) i = P_vec h u i",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L6c-NDim",
+      "lean_name": "NDim.active_linear_comb_orthogonal_to_nullspace",
+      "paper_anchor": "Section 4.4 (n-Dimensional active-combination orthogonality)",
+      "statement": "For any linear combination u = c1*v1 + c2*v2 + c3*v3 + c4*v4 and any z orthogonal to each of v1..v4: <z, u>_n = 0. NOTE: the interpretation that v1..v4 span H_r and z lies in ker G(h0) is an unverified reading; the theorem is the pure orthogonality statement",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L3b-NDim",
+      "lean_name": "NDim.three_token_normal_orthogonal_ndim",
+      "paper_anchor": "Appendix A Proposition 2 (n-Dimensional)",
+      "statement": "For all n, p1+p2+p3=1, and z orthogonal to w2-w1 and w3-w1: <z, w_i - w_bar>_n = 0 for i in {1,2,3}",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L9a-NDim",
+      "lean_name": "AmplificationLaw.p04_L9_linear_logit_amplification_ndim",
+      "paper_anchor": "Appendix A Proposition 6 / Section 4.1",
+      "statement": "For v_md = c*u_loc + v_perp with <d_m, v_perp>_n = 0: <d_m, v_md>_n = c * <d_m, u_loc>_n. NOTE: the measured numbers (1/c = 11.2-32.3x for c = 0.031-0.089) are an application of the identity, not part of the theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L9b",
+      "lean_name": "AmplificationLaw.p04_L9_quadratic_fisher_amplification",
+      "paper_anchor": "Appendix A Proposition 6 / Section 4.1",
+      "statement": "G(c*u, c*u) = c^2 * G(u, u) for the 3-token form (homogeneity of the quadratic form). NOTE: the decomposition G(v_md, v_md) = c^2 * G(u_loc, u_loc) with v_perp in ker G requires additional bilinear-expansion hypotheses (G(u_loc, v_perp) = 0, G(v_perp, v_perp) = 0) that NO theorem states or proves",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L10a",
+      "lean_name": "PfaffianHodge.p04_L10_pfaffian_vorticity_identity",
+      "paper_anchor": "Appendix A Proposition 7 / Section 4.3",
+      "statement": "Under the symmetric Hessian Phi_xy = Phi_yx: curlScaledGradient(mu, mu_x, mu_y, Phi_x, Phi_y, Phi_xy, Phi_yx) = mu_x * Phi_y - mu_y * Phi_x",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L10b-NDim",
+      "lean_name": "PfaffianHodge.p04_L10_hodge_pythagorean_ndim",
+      "paper_anchor": "Appendix A Proposition 7 / Section 4.3",
+      "statement": "For orthogonal g and r (<g,r>_n = 0): ||g+r||^2 = ||g||^2 + ||r||^2 and ||g||^2 <= ||g+r||^2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L11a-NDim",
+      "lean_name": "SubspaceBranchNLL.p04_L11_active_branch_minimum_norm_ndim",
+      "paper_anchor": "Appendix A Proposition 8 / Section 4.4",
+      "statement": "Under <u_act, u_perp>_n = 0 and <d_m, u_perp>_n = 0: <d_m, u_act + u_perp>_n = <d_m, u_act>_n and ||u_act||^2 <= ||u_act + u_perp||^2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L11b",
+      "lean_name": "SubspaceBranchNLL.p04_L11_branching_nll_dominates_sampling",
+      "paper_anchor": "Appendix A Proposition 8 / Section 4.4",
+      "statement": "Under 0 < eps_samp and Delta_1k < T * eps_samp: Delta_1k < (T+1)*eps_samp and T*eps_samp - Delta_1k < (T+1)*eps_samp - Delta_1k. NOTE: the O(1/T) amortized-NLL interpretation is a hand-derived reading of this inequality; only the inequality itself is machine-checked",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L12",
+      "lean_name": "ShiftGauge.p04_L12_shift_gauge_in_fisher_nullspace",
+      "paper_anchor": "Appendix A Proposition 9 / Section 3.2",
+      "statement": "Under p1 + p2 + p3 = 1, the uniform shift direction (c,c,c) has vanishing centered components and G(du, dv) = 0. NOTE: the identification with the affine span structure measured in C8 is an interpretation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L13a",
+      "lean_name": "StructuralNecessity.p04_L13_four_token_vertical_activation",
+      "paper_anchor": "Appendix A Proposition 10 / Section 3.5 & 4.2",
+      "statement": "Under p1+p2+p3+p4 = 1 and v3 orthogonal to w2-w1 and w3-w1: <v3, w1 - w_bar> = (-p4)*<v3, w4-w1> and <v3, w4 - w_bar> = (1-p4)*<v3, w4-w1>. NOTE: the phrase that any p4 > 0 activates v3 necessarily is an interpretation; the theorem proves only these two coefficient identities",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L13b",
+      "lean_name": "StructuralNecessity.p04_L13_closed_form_bracket_torsion",
+      "paper_anchor": "Appendix A Proposition 10 / Section 4.2 & 4.3",
+      "statement": "Under the two Kato equations (lam_2 - lam_a)*dv1_v2 = beta_C12a and (lam_1 - lam_a)*dv2_v1 = beta_C12a: (lam_1 - lam_a)*((lam_2 - lam_a)*dv1_v2) - (lam_2 - lam_a)*((lam_1 - lam_a)*dv2_v1) = (lam_1 - lam_2)*beta_C12a",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L14a-NDim",
+      "lean_name": "FrontierTrainingBridge.p04_L14_grpo_gradient_in_active_subspace_ndim",
+      "paper_anchor": "Appendix A Proposition 11 / Section 5",
+      "statement": "For g_grpo = w1*s1 + w2*s2 + w3*s3 and any z orthogonal to each of s1, s2, s3: <z, g_grpo>_n = 0. NOTE: the identification of s1..s3 with GRPO per-sample gradients and of the orthogonal space with ker G(h) is an interpretation, not part of the theorem",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L14b",
+      "lean_name": "FrontierTrainingBridge.p04_L14_forking_token_fisher_susceptibility_peak",
+      "paper_anchor": "Appendix A Proposition 11 / Section 5",
+      "statement": "For 0 < m: (k+m)*(k-m) = k^2 - m^2, (k+m)*(k-m) < k^2, and (k+k)*(k-k) = 0 (the p*q factor peaks at m = 0 and vanishes at m = k)",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L14c",
+      "lean_name": "FrontierTrainingBridge.p04_L14_mla_nullspace_compression_lossless",
+      "paper_anchor": "Appendix A Proposition 11 / Section 5",
+      "statement": "G(da + 0, da + 0) = G(da, da) for the 3-token form (adding a zero component changes nothing). NOTE: this is a trivial identity; the substantive MLA claim (projecting out any u_perp with <d_m, u_perp> = 0 preserves G) is proven in the stronger form by the future-work theorem L17b, not by this statement",
+      "axioms": []
+    },
+    {
+      "id": "P04-L15a",
+      "lean_name": "UnifiedTheoryV2.p04_L15_multi_horizon_fisher_filtration",
+      "paper_anchor": "Appendix A Proposition 12 / Section 3.9 axis 1 & 4.7 (C31)",
+      "statement": "Under 0 <= G0 and 0 <= Gkv, with G12 = G0 + Gkv: G0 <= G12, (G12 = 0 iff (G0 = 0 and Gkv = 0)), and (G0 = 0 -> G12 = Gkv)",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L15b",
+      "lean_name": "UnifiedTheoryV2.p04_L15_torsion_ensemble_rank_inflation",
+      "paper_anchor": "Appendix A Proposition 12 / Section 3.9 axis 2 & 4.7 (C30-O5)",
+      "statement": "For G1 = u1^2, G2 = u2^2, G_ens = G1 + G2: (0*0 = 0), (1*1 + 0*0 = 1), (0*0 + 1*1 = 1), and (G_ens = 0 iff (u1 = 0 and u2 = 0)). NOTE: the theorem proves only this algebraic statement about two rank-1 forms in different coordinates; the mechanism that non-involutive torsion rotates the frames across prompts is an interpretation, not formalized here",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L15c",
+      "lean_name": "UnifiedTheoryV2.p04_L15_bellman_entropy_barrier_crossing",
+      "paper_anchor": "Appendix A Proposition 12 / Section 3.9 axis 5 & 4.7 (C30-O7, C33)",
+      "statement": "Under 0 < c, H_int < H_fork, and c*(H_fork - H_int) < V_right - V_wrong: 0 < c*(H_fork - H_int) and V_wrong - c*H_int < V_right - c*H_fork. NOTE: strictly conditional; the theorem contains NO fork-detection claim (no kappa_23). The kappa_23-as-fork-marker hypothesis is separate and not supported by C33; the entropy-barrier premise IS supported",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L16a",
+      "lean_name": "PlatonicAndPositionalGeometry.p04_L16_orthogonal_isometry_preserves_fisher",
+      "paper_anchor": "Appendix A Proposition 13 / Section 5 (Balestriero & LeCun 2026, arXiv:2610.39302)",
+      "statement": "Under c*c + s*s = 1 (2D rotation R(c,s)), the pullback-Fisher form with simultaneously rotated token coordinates and tangent coordinates equals the unrotated form (G_rot = G for the 3-token bilinear form)",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L16b",
+      "lean_name": "PlatonicAndPositionalGeometry.p04_L16_disjoint_view_continuation_orthogonality",
+      "paper_anchor": "Appendix A Proposition 13 / Section 5 (Claim C17 interpretation)",
+      "statement": "For G_A(u1,u2) = lam_A*u1^2 and G_B(u1,u2) = lam_B*u2^2 with 0 < lam_A, 0 < lam_B: (0 < G_A(1,0) and G_B(1,0) = 0) and (0 < G_B(0,1) and G_A(0,1) = 0). NOTE: the paraphrase or bad-views reading of C17 is an interpretation of this disjointness",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L16c",
+      "lean_name": "PlatonicAndPositionalGeometry.p04_L16_roformer_relative_vs_unembedding",
+      "paper_anchor": "Appendix A Proposition 13 / Deviation P04-D-014 (Su et al. 2024)",
+      "statement": "Under c*c + s*s = 1: (1) rotating q and k together preserves <R q, R k> = <q, k>; (2) rotating h against a fixed unembedding row w changes the logit by (c-1)*<w,h> - s*(w1*h2 - w2*h1), vanishing generically only for the trivial rotation (c=1, s=0)",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L16d",
+      "lean_name": "PlatonicAndPositionalGeometry.p04_L16_causal_mask_position_in_fisher_nullspace",
+      "paper_anchor": "Appendix A Proposition 13 / Section 5 (Haviv et al. 2022 & Claim C12)",
+      "statement": "For h_t = h_sem + t*u_pos with <w_probe, h_sem> = 0, <w_probe, u_pos> = 1, <d_m, u_pos> = 0: <w_probe, h_t> = t and <d_m, h_t> = <d_m, h_sem> (position is linearly readable while every next-token logit difference stays invariant)",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L17a",
+      "lean_name": "InterpretabilityLoRAAndSteeringBridge.p04_L17_superposition_softmax_sparsity_collapse",
+      "paper_anchor": "C12",
+      "statement": "Theorem P04-L17a (Superposition vs. Softmax Sparsity Rank Collapse at W_U — Elhage et al. 2022 & Claim C12):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L17b",
+      "lean_name": "InterpretabilityLoRAAndSteeringBridge.p04_L17_lora_nullspace_update_equivalence_ndim",
+      "paper_anchor": "C12",
+      "statement": "Theorem P04-L17b (LoRA Low-Rank Adaptation Equivalence on the Active Fisher Subspace — Hu et al. 2021 & Claim C12):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L17c",
+      "lean_name": "InterpretabilityLoRAAndSteeringBridge.p04_L17_single_direction_ablation_cot_bypass",
+      "paper_anchor": "Appendix A (audit-closure / future-work)",
+      "statement": "Theorem P04-L17c (Multi-Step CoT Bypass of 1D Directional Ablation via Torsion & KV-Cache — Claims C14, C31):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L17d",
+      "lean_name": "InterpretabilityLoRAAndSteeringBridge.p04_L17_slds_voronoi_regime_switching",
+      "paper_anchor": "Appendix A (audit-closure / future-work)",
+      "statement": "Theorem P04-L17d (Voronoi Basin Chart Switching in Piecewise-Linear CoT Dynamics — Claims C18, C20):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L18a",
+      "lean_name": "FisherLoRAAndSteeringHierarchy.p04_L18_lora_null_and_fisher_subspace_orthogonality",
+      "paper_anchor": "Appendix A (audit-closure / future-work)",
+      "statement": "Theorem P04-L18a (Unification of LoRA-Null and Fisher-Subspace LoRA Initialization — Tang et al., AAAI 2026; Feng et al., ICML 2026; FUTURE WORK, not in paper count):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L18b",
+      "lean_name": "FisherLoRAAndSteeringHierarchy.p04_L18_repe_sae_local_fisher_steering_hierarchy",
+      "paper_anchor": "C13",
+      "statement": "Theorem P04-L18b (Perturbation Norm Hierarchy: Local Fisher < Sparse SAE < Dense RepE at Equal Fisher Effect — Zou et al. 2023, Bayat et al. 2025 & Claim C13):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L18c",
+      "lean_name": "FisherLoRAAndSteeringHierarchy.p04_L18_riemannian_flat_vs_subriemannian_holonomy",
+      "paper_anchor": "Appendix A (audit-closure / future-work)",
+      "statement": "Theorem P04-L18c (Integrable Riemannian Zero-Holonomy vs. Non-Involutive Sub-Riemannian Loop Holonomy — Claims C14, C18):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L19a",
+      "lean_name": "AuditClosure.p04_L19a_dual_basis_biorthogonal_construction_ndim",
+      "paper_anchor": "C25",
+      "statement": "Theorem P04-L19a (Constructive Cofactor Biorthogonal Dual Basis — Closes P04-L6b Gap, Claim C25):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L19b",
+      "lean_name": "AuditClosure.p04_L19b_constructed_dual_selectivity",
+      "paper_anchor": "C25",
+      "statement": "Theorem P04-L19b (End-to-End Constructed Dual-Basis Branch Selectivity — Closes P04-L6b, Claim C25):**",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L19c",
+      "lean_name": "AuditClosure.p04_L19c_bilinear_expansion_ndim",
+      "paper_anchor": "C27",
+      "statement": "Theorem P04-L19c (Bilinear Fisher Nullspace Expansion — Closes P04-L9b Gap, Claim C27):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L19d",
+      "lean_name": "AuditClosure.p04_L19d_act_caa_norm_matched_advantage_ndim",
+      "paper_anchor": "C27",
+      "statement": "Theorem P04-L19d (Norm-Matched Act-CAA Advantage — Closes Claim C27 Projection Parity):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L19e",
+      "lean_name": "AuditClosure.p04_L19e_global_centering_vs_shift_gauge_ndim",
+      "paper_anchor": "C8",
+      "statement": "Theorem P04-L19e (Global Mean-Centering Invariance vs. Per-Token Shift-Gauge — Claim C8 Audit):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L19f",
+      "lean_name": "AuditClosure.p04_L19f_pre_vs_post_norm_diagonal_gain_ndim",
+      "paper_anchor": "Appendix A (audit-closure / future-work)",
+      "statement": "Theorem P04-L19f (Pre-Norm vs. Post-Norm Diagonal Gain & Scalar Calibration Mismatch — P04-D-018b):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L19g",
+      "lean_name": "AuditClosure.p04_L19g_two_vertex_O2_bridge_gauge_trivializability",
+      "paper_anchor": "C18",
+      "statement": "Theorem P04-L19g (Single-Bridge `O(2)` Gauge Trivializability — Claim C18 Cheeger Bottleneck):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "id": "P04-L19h",
+      "lean_name": "AuditClosure.p04_L19h_nonunit_radial_blowup_ndim",
+      "paper_anchor": "Appendix A (audit-closure / future-work)",
+      "statement": "Theorem P04-L19h (`n`-Dimensional Non-Unit Radial Blowup — Bridges P04-D-017 to `NDim`):**",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  ]
+}

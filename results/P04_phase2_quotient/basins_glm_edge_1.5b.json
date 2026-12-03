@@ -1,0 +1,23 @@
+{
+  "model": "THUDM/glm-edge-1.5b-chat",
+  "slug": "glm_edge_1.5b",
+  "revision": "7b201d3c160c25beda4cf0d107617ad975cd1ca8",
+  "generated_at_utc": "2026-11-04T23:43:34.514587+00:00",
+  "elapsed_sec": 466.0,
+  "T50": {
+    "n_basins": 5334,
+    "largest_basin": 2,
+    "share_singletons": 0.9981252343457068,
+    "human_same_basin": 0.002179440610243371,
+    "random_same_basin": 0.0,
+    "ratio": null
+  },
+  "last": {
+    "n_basins": 1883,
+    "largest_basin": 300,
+    "share_singletons": 0.712161444503452,
+    "human_same_basin": 0.01888848528877588,
+    "random_same_basin": 0.009091545562745667,
+    "ratio": 2.077587925883035
+  }
+}

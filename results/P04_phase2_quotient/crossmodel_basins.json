@@ -1,0 +1,96 @@
+{
+  "script": "scripts/p04_crossmodel_basin_analysis.py",
+  "results": {
+    "minicpm5_2b": {
+      "T50_ratio": 2.1557430351828004,
+      "T50_giant_share": 0.21145209580838323,
+      "T50_n_basins": 4071,
+      "last_ratio": 1.906477298608732,
+      "last_giant_share": 0.2404565868263473
+    },
+    "qwen2.5_0.5b": {
+      "T50_ratio": null,
+      "T50_giant_share": 0.001309880239520958,
+      "T50_n_basins": 5272,
+      "last_ratio": 1.9551997356120498,
+      "last_giant_share": 0.14520958083832336
+    },
+    "qwen2.5_1.5b": {
+      "T50_ratio": 181.58917544496913,
+      "T50_giant_share": 0.0024326347305389222,
+      "T50_n_basins": 5320,
+      "last_ratio": 2.148495363626483,
+      "last_giant_share": 0.09917664670658682
+    },
+    "qwen2.5_3b": {
+      "T50_ratio": null,
+      "T50_giant_share": 0.000561377245508982,
+      "T50_n_basins": 5342,
+      "last_ratio": 1.9039023340422085,
+      "last_giant_share": 0.059880239520958084
+    },
+    "glm_edge_1.5b": {
+      "T50_ratio": null,
+      "T50_giant_share": 0.00037425149700598805,
+      "T50_n_basins": 5334,
+      "last_ratio": 2.077587925883035,
+      "last_giant_share": 0.0561377245508982
+    },
+    "tinyllama_1.1b": {
+      "T50_ratio": 1.6272415402685987,
+      "T50_giant_share": 0.4818488023952096,
+      "T50_n_basins": 1833,
+      "last_ratio": 1.5288929238096924,
+      "last_giant_share": 0.5559505988023952
+    },
+    "ds_r1_llama_8b": {
+      "T50_ratio": null,
+      "T50_giant_share": 0.00280688622754491,
+      "T50_n_basins": 5304,
+      "last_ratio": 1.7357788829298522,
+      "last_giant_share": 0.05145958083832335
+    },
+    "smollm2_1.7b": {
+      "T50_ratio": 217.90701053396296,
+      "T50_giant_share": 0.0018712574850299401,
+      "T50_n_basins": 5298,
+      "last_ratio": 2.336804402508986,
+      "last_giant_share": 0.0780314371257485
+    },
+    "opt_1.3b": {
+      "T50_ratio": 145.2713403559753,
+      "T50_giant_share": 0.0020583832335329343,
+      "T50_n_basins": 5288,
+      "last_ratio": 1.8282447595820022,
+      "last_giant_share": 0.06324850299401198
+    },
+    "gpt2_medium": {
+      "T50_ratio": null,
+      "T50_giant_share": 0.0014970059880239522,
+      "T50_n_basins": 5310,
+      "last_ratio": 1.8130588499965719,
+      "last_giant_share": 0.04958832335329341
+    },
+    "mistral_7b": {
+      "T50_ratio": 108.95350526698148,
+      "T50_giant_share": 0.0029940119760479044,
+      "T50_n_basins": 5275,
+      "last_ratio": 2.568771544534928,
+      "last_giant_share": 0.07990269461077844
+    },
+    "pythia_1.4b": {
+      "T50_ratio": 72.63567017798765,
+      "T50_giant_share": 0.0018712574850299401,
+      "T50_n_basins": 5320,
+      "last_ratio": 2.0609814390993426,
+      "last_giant_share": 0.09487275449101797
+    }
+  },
+  "n_models": 12,
+  "n_ratio_ge_2": 6,
+  "ratio_range": [
+    1.6272415402685987,
+    217.90701053396296
+  ],
+  "verdict_note": "T50-ratio=undefiniert wo random_same_basin=0 (Becken fast nur Singletons: menschliche Paare teilen Becken nur selten, Zufall nie). Vergleichsgroesse: last-token-ratio + giant-share."
+}

@@ -1,0 +1,23 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-1.7B",
+  "slug": "smollm2_1.7b",
+  "revision": "effd688a12921b4cc83e3312b6feb579f70f9c71",
+  "generated_at_utc": "2026-11-05T00:00:36.362693+00:00",
+  "elapsed_sec": 255.1,
+  "T50": {
+    "n_basins": 5298,
+    "largest_basin": 10,
+    "share_singletons": 0.996791241978105,
+    "human_same_basin": 0.002179440610243371,
+    "random_same_basin": 1.0001700289049139e-05,
+    "ratio": 217.90701053396296
+  },
+  "last": {
+    "n_basins": 1373,
+    "largest_basin": 417,
+    "share_singletons": 0.7050254916241806,
+    "human_same_basin": 0.04358881220486742,
+    "random_same_basin": 0.018653171039076644,
+    "ratio": 2.336804402508986
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "generated_at_utc": "2026-11-14T23:37:03.906556+00:00",
+  "script": "scripts/p04_phase2_basin_separation.py",
+  "status": "round-2 test 2 (GATE-08); MiniCPM5-2B; basin partition = greedy decoder classes; C9 giant_excluded bug fixed",
+  "T50": {
+    "raw": {
+      "all_basins": {
+        "median_within": 135.90623474121094,
+        "median_between": 136.80978393554688,
+        "dominance_within_lt_between": 0.5174058496,
+        "n_within_sampled": 50000,
+        "total_within_pairs_available": 641046,
+        "n_between_sampled": 50000
+      },
+      "giant_excluded": {
+        "median_within": 131.81045532226562,
+        "median_between": 137.0880584716797,
+        "dominance_within_lt_between": 0.5694675988611199,
+        "n_within_sampled": 3161,
+        "total_within_pairs_available": 3161,
+        "n_between_sampled": 50000
+      }
+    },
+    "shell": {
+      "all_basins": {
+        "median_within": 1235.7579345703125,
+        "median_between": 1249.163330078125,
+        "dominance_within_lt_between": 0.5225304908,
+        "n_within_sampled": 50000,
+        "total_within_pairs_available": 641046,
+        "n_between_sampled": 50000
+      },
+      "giant_excluded": {
+        "median_within": 1211.748779296875,
+        "median_between": 1248.8592529296875,
+        "dominance_within_lt_between": 0.5548730338500475,
+        "n_within_sampled": 3161,
+        "total_within_pairs_available": 3161,
+        "n_between_sampled": 50000
+      }
+    }
+  },
+  "last_token": {
+    "raw": {
+      "all_basins": {
+        "median_within": 135.40505981445312,
+        "median_between": 136.80047607421875,
+        "dominance_within_lt_between": 0.5223806312,
+        "n_within_sampled": 50000,
+        "total_within_pairs_available": 920621,
+        "n_between_sampled": 50000
+      },
+      "giant_excluded": {
+        "median_within": 135.04554748535156,
+        "median_between": 136.94520568847656,
+        "dominance_within_lt_between": 0.5235031408,
+        "n_within_sampled": 50000,
+        "total_within_pairs_available": 95651,
+        "n_between_sampled": 50000
+      }
+    },
+    "shell": {
+      "all_basins": {
+        "median_within": 1236.8267822265625,
+        "median_between": 1249.336181640625,
+        "dominance_within_lt_between": 0.5212246612,
+        "n_within_sampled": 50000,
+        "total_within_pairs_available": 920621,
+        "n_between_sampled": 50000
+      },
+      "giant_excluded": {
+        "median_within": 1232.644775390625,
+        "median_between": 1250.3397216796875,
+        "dominance_within_lt_between": 0.523407648,
+        "n_within_sampled": 50000,
+        "total_within_pairs_available": 95651,
+        "n_between_sampled": 50000
+      }
+    }
+  },
+  "elapsed_sec": 37.5
+}

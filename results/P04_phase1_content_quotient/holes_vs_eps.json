@@ -1,0 +1,214 @@
+{
+  "n_classes": 7384,
+  "class_size_max": 6,
+  "spread_min": 3.903274773620069e-06,
+  "spread_max": 0.0005690807593055069,
+  "total_possible_holes": 9744,
+  "curve": [
+    {
+      "eps": 0.0,
+      "S1_holes": 0,
+      "classes_collapsed": 0
+    },
+    {
+      "eps": 1.7072422779165208e-05,
+      "S1_holes": 239,
+      "classes_collapsed": 236
+    },
+    {
+      "eps": 3.4144845558330416e-05,
+      "S1_holes": 991,
+      "classes_collapsed": 956
+    },
+    {
+      "eps": 5.1217268337495623e-05,
+      "S1_holes": 1975,
+      "classes_collapsed": 1890
+    },
+    {
+      "eps": 6.828969111666083e-05,
+      "S1_holes": 2910,
+      "classes_collapsed": 2760
+    },
+    {
+      "eps": 8.536211389582604e-05,
+      "S1_holes": 3721,
+      "classes_collapsed": 3504
+    },
+    {
+      "eps": 0.00010243453667499125,
+      "S1_holes": 4367,
+      "classes_collapsed": 4079
+    },
+    {
+      "eps": 0.00011950695945415645,
+      "S1_holes": 4836,
+      "classes_collapsed": 4489
+    },
+    {
+      "eps": 0.00013657938223332166,
+      "S1_holes": 5224,
+      "classes_collapsed": 4802
+    },
+    {
+      "eps": 0.00015365180501248688,
+      "S1_holes": 5535,
+      "classes_collapsed": 5031
+    },
+    {
+      "eps": 0.00017072422779165208,
+      "S1_holes": 5823,
+      "classes_collapsed": 5229
+    },
+    {
+      "eps": 0.00018779665057081727,
+      "S1_holes": 6073,
+      "classes_collapsed": 5389
+    },
+    {
+      "eps": 0.0002048690733499825,
+      "S1_holes": 6333,
+      "classes_collapsed": 5545
+    },
+    {
+      "eps": 0.00022194149612914771,
+      "S1_holes": 6591,
+      "classes_collapsed": 5695
+    },
+    {
+      "eps": 0.0002390139189083129,
+      "S1_holes": 6833,
+      "classes_collapsed": 5838
+    },
+    {
+      "eps": 0.0002560863416874781,
+      "S1_holes": 7065,
+      "classes_collapsed": 5971
+    },
+    {
+      "eps": 0.0002731587644666433,
+      "S1_holes": 7296,
+      "classes_collapsed": 6105
+    },
+    {
+      "eps": 0.00029023118724580855,
+      "S1_holes": 7536,
+      "classes_collapsed": 6235
+    },
+    {
+      "eps": 0.00030730361002497377,
+      "S1_holes": 7770,
+      "classes_collapsed": 6362
+    },
+    {
+      "eps": 0.00032437603280413893,
+      "S1_holes": 8019,
+      "classes_collapsed": 6491
+    },
+    {
+      "eps": 0.00034144845558330416,
+      "S1_holes": 8203,
+      "classes_collapsed": 6591
+    },
+    {
+      "eps": 0.0003585208783624694,
+      "S1_holes": 8386,
+      "classes_collapsed": 6690
+    },
+    {
+      "eps": 0.00037559330114163454,
+      "S1_holes": 8539,
+      "classes_collapsed": 6768
+    },
+    {
+      "eps": 0.00039266572392079977,
+      "S1_holes": 8696,
+      "classes_collapsed": 6849
+    },
+    {
+      "eps": 0.000409738146699965,
+      "S1_holes": 8830,
+      "classes_collapsed": 6920
+    },
+    {
+      "eps": 0.0004268105694791302,
+      "S1_holes": 8916,
+      "classes_collapsed": 6963
+    },
+    {
+      "eps": 0.00044388299225829543,
+      "S1_holes": 9024,
+      "classes_collapsed": 7018
+    },
+    {
+      "eps": 0.0004609554150374606,
+      "S1_holes": 9124,
+      "classes_collapsed": 7069
+    },
+    {
+      "eps": 0.0004780278378166258,
+      "S1_holes": 9244,
+      "classes_collapsed": 7129
+    },
+    {
+      "eps": 0.000495100260595791,
+      "S1_holes": 9328,
+      "classes_collapsed": 7173
+    },
+    {
+      "eps": 0.0005121726833749562,
+      "S1_holes": 9436,
+      "classes_collapsed": 7227
+    },
+    {
+      "eps": 0.0005292451061541214,
+      "S1_holes": 9552,
+      "classes_collapsed": 7286
+    },
+    {
+      "eps": 0.0005463175289332866,
+      "S1_holes": 9651,
+      "classes_collapsed": 7336
+    },
+    {
+      "eps": 0.0005633899517124519,
+      "S1_holes": 9725,
+      "classes_collapsed": 7374
+    },
+    {
+      "eps": 0.0005804623744916171,
+      "S1_holes": 9744,
+      "classes_collapsed": 7384
+    },
+    {
+      "eps": 0.0005975347972707823,
+      "S1_holes": 9744,
+      "classes_collapsed": 7384
+    },
+    {
+      "eps": 0.0006146072200499475,
+      "S1_holes": 9744,
+      "classes_collapsed": 7384
+    },
+    {
+      "eps": 0.0006316796428291126,
+      "S1_holes": 9744,
+      "classes_collapsed": 7384
+    },
+    {
+      "eps": 0.0006487520656082779,
+      "S1_holes": 9744,
+      "classes_collapsed": 7384
+    },
+    {
+      "eps": 0.0006658244883874431,
+      "S1_holes": 9744,
+      "classes_collapsed": 7384
+    },
+    {
+      "eps": 0.0006828969111666083,
+      "S1_holes": 9744,
+      "classes_collapsed": 7384
+    }
+  ]
+}

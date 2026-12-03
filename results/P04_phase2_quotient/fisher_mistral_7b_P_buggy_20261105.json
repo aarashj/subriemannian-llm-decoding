@@ -1,0 +1,17 @@
+{
+  "generated_at_utc": "2026-11-05T09:40:43.469364+00:00",
+  "script": "scripts/p04_crossmodel_fisher.py",
+  "slug": "mistral_7b",
+  "n_points": 100,
+  "d": 4096,
+  "r_eff": {
+    "mean": 1.000000000007743,
+    "median": 1.0000000000067761,
+    "p90": 1.0000000000138378
+  },
+  "lam1": {
+    "mean": 6231377408.6873045,
+    "median": 6372155125.9787655
+  },
+  "elapsed_sec": 113.3
+}

@@ -1,0 +1,42 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local caches, HuggingFace weights, and large intermediate arrays
+.cache/
+results/paraphrase_classes/
+data/gsm8k_sample_100.json
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# Logs, raw dumps, and temporary files
+*.log
+*.jsonl
+*.tmp
+*~
+.coverage
+
+# Secrets and local environment
+.env
+.env.*
+
+# Lean build artifacts
+formal/.lake/
+formal/build/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

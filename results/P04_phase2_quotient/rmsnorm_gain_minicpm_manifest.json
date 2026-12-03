@@ -1,0 +1,11 @@
+{
+  "generated_at_utc": "2026-11-05",
+  "source": "<HF_HOME>/hub/models--openbmb--MiniCPM5-2B/snapshots/f97400052a43d642bbc6e9975e2397e3ae6a6b52/model-00000-of-00001.safetensors",
+  "snapshot_revision": "f97400052a43d642bbc6e9975e2397e3ae6a6b52",
+  "tensor": "model.norm.weight",
+  "shape": [
+    2048
+  ],
+  "dtype": "float32",
+  "sha256": "2fe7095cd8658e5c11ec95facff7be3b4d4c1f5b5a4b4a3bb8b6bd56e540745b"
+}

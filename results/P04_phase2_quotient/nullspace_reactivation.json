@@ -1,0 +1,65 @@
+{
+  "generated_at_utc": "2026-11-05T23:11:28.452454+00:00",
+  "script": "scripts/p04_nullspace_reactivation.py",
+  "spec": "blind spot 2 / C31: does a 1-step-dead nullspace direction change the t+1 distribution via the KV cache? (same emitted token held fixed; 3 arms: null_pre = v_null into last-layer INPUT [KV path], act_pre = v_act positive control, null_post = v_null into last-layer OUTPUT [negative control, no KV path])",
+  "injection": "eps*||h_t||*v added at the last position of decoder_layers[-1] (pre-hook on input for *_pre arms, post-hook on output for null_post)",
+  "fixes_vs_2026_11_05": [
+    "pre-hook injection on decoder_layers[-1] input so the perturbation reaches the final layer's KV cache (old post-hook sat behind all KV projections -> KL identically 0)",
+    "SVD slicing Vt[:, :R_ACT, :] selects the top-8 singular vectors per prompt (old Vt[:R_ACT] sliced the batch dim / prompt-0 frame reuse)",
+    "attention_mask passed to every model() call (left-padded inputs)"
+  ],
+  "supersedes": "nullspace_reactivation_buggy_kv_artifact_20261105.json (graph-disconnection artifact, KL=0)",
+  "n_prompts": 50,
+  "n_steps": 49,
+  "eps": 0.05,
+  "r_act": 8,
+  "kl_thresh": 0.01,
+  "arms": {
+    "null_pre": {
+      "kl_t": {
+        "median": 0.0022663911804556847,
+        "mean": 0.002651934161425877,
+        "p90": 0.0059940582141280166
+      },
+      "react_kl": {
+        "median": 0.00013310931535670534,
+        "mean": 0.00027350044172868237,
+        "p90": 0.0006491033593192696,
+        "frac_gt_0.01": 0.0
+      },
+      "same_token_rate": 0.9795918367346939,
+      "n_pairs": 2450
+    },
+    "act_pre": {
+      "kl_t": {
+        "median": 0.569947361946106,
+        "mean": 0.795124086264751,
+        "p90": 1.899859523773193
+      },
+      "react_kl": {
+        "median": 0.00015426232857862487,
+        "mean": 0.0003281565357077755,
+        "p90": 0.0008287516946438698,
+        "frac_gt_0.01": 0.0
+      },
+      "same_token_rate": 0.6138775510204082,
+      "n_pairs": 2450
+    },
+    "null_post": {
+      "kl_t": {
+        "median": 0.0018243617960251868,
+        "mean": 0.0024548729447278453,
+        "p90": 0.005842881696298718
+      },
+      "react_kl": {
+        "median": 0.0,
+        "mean": 0.0,
+        "p90": 0.0,
+        "frac_gt_0.01": 0.0
+      },
+      "same_token_rate": 0.9836734693877551,
+      "n_pairs": 2450
+    }
+  },
+  "elapsed_sec": 116.6
+}

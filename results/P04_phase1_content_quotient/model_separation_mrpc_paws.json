@@ -1,0 +1,47 @@
+{
+  "MiniCPM5-2B": {
+    "within_median": 49.46079635620117,
+    "between_min": 4.26925802230835,
+    "ratio": 0.08631599846396507
+  },
+  "Qwen2.5-7B": {
+    "within_median": 41.40916442871094,
+    "between_min": 3.3552663326263428,
+    "ratio": 0.08102714408552464
+  },
+  "Mistral-7B": {
+    "within_median": 56.942195892333984,
+    "between_min": 5.7466020584106445,
+    "ratio": 0.10091992358841044
+  },
+  "Pythia-2.8B": {
+    "within_median": 16.838647842407227,
+    "between_min": 1.7765837907791138,
+    "ratio": 0.10550632137486024
+  },
+  "SmolLM-1.7B": {
+    "within_median": 5.369052886962891,
+    "between_min": 0.3433946967124939,
+    "ratio": 0.0639581512684152
+  },
+  "TinyLlama-1.1B": {
+    "within_median": 14.185978889465332,
+    "between_min": 1.4523687362670898,
+    "ratio": 0.10238057927364007
+  },
+  "GPT2-medium": {
+    "within_median": 14.238311767578125,
+    "between_min": 0.8125,
+    "ratio": 0.05706434957058134
+  },
+  "MiniCPM-Grassmann": {
+    "within_median": 32.89464569091797,
+    "between_min": 4.1086320877075195,
+    "ratio": 0.124902761571373
+  },
+  "MiniCPM-LM-only": {
+    "within_median": 32.71527099609375,
+    "between_min": 3.2575032711029053,
+    "ratio": 0.09957133692983487
+  }
+}

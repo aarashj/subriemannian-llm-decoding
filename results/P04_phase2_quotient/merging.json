@@ -1,0 +1,46 @@
+{
+  "generated_at_utc": "2026-11-03T20:53:21.470034+00:00",
+  "script": "scripts/p04_phase2_merging.py",
+  "prereg": "PREREG-P04-20261103 section 7 (E12 target switch)",
+  "n": 5344,
+  "k": 2,
+  "mst_n_edges": 5343,
+  "total_merge_persistence": 2.982897996902466,
+  "merge_scale_quantiles": {
+    "p50": 0.00015065479965414852,
+    "p90": 0.00036998462746851146,
+    "p99": 0.0014187427004799247
+  },
+  "stability": {
+    "1000": {
+      "bootstrap": 200,
+      "w1_norm_mean": 0.7261111496560784,
+      "w1_norm_p95": 0.8602098312953389,
+      "sig_merge_count_mean": 33.84,
+      "sig_merge_count_stable_20pct": 0.03,
+      "pass": false
+    },
+    "2000": {
+      "bootstrap": 200,
+      "w1_norm_mean": 0.5445858199488413,
+      "w1_norm_p95": 0.7821899589158091,
+      "sig_merge_count_mean": 37.365,
+      "sig_merge_count_stable_20pct": 0.12,
+      "pass": false
+    },
+    "4000": {
+      "bootstrap": 200,
+      "w1_norm_mean": 0.21919636312867205,
+      "w1_norm_p95": 0.37227835253222047,
+      "sig_merge_count_mean": 46.975,
+      "sig_merge_count_stable_20pct": 0.895,
+      "pass": false
+    }
+  },
+  "null": {
+    "draws": 50,
+    "p95_merge_scale": 0.0014672763529367324,
+    "significant_merges_above_p95": 53
+  },
+  "finding": "The merging spectrum is the honest E12 object: it records at which eps-scales the quotient points merge. Significant merges above the matched null are candidates for coarse semantic structure; none of this is claimed as H1/H2 topology."
+}

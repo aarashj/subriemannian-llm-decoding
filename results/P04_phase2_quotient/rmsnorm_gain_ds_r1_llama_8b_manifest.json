@@ -1,0 +1,12 @@
+{
+  "generated_at_utc": "2026-11-05",
+  "source": "<HF_HOME>/hub/models--deepseek-ai--DeepSeek-R1-Distill-Llama-8B/snapshots/74fbf131a939963dd1e244389bb61ad0d0440a4d",
+  "snapshot_revision": "74fbf131a939963dd1e244389bb61ad0d0440a4d",
+  "tensor": "model.norm.weight",
+  "shape": [
+    4096
+  ],
+  "variant_decision": "gain",
+  "kl_raw_median": 7.571619208252018,
+  "kl_gain_median": 7.469762918983151
+}

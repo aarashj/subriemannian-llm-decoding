@@ -1,0 +1,23 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "slug": "qwen2.5_0.5b",
+  "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "generated_at_utc": "2026-11-04T23:20:59.412961+00:00",
+  "elapsed_sec": 359.9,
+  "T50": {
+    "n_basins": 5272,
+    "largest_basin": 7,
+    "share_singletons": 0.993361153262519,
+    "human_same_basin": 0.0032691609153650564,
+    "random_same_basin": 0.0,
+    "ratio": null
+  },
+  "last": {
+    "n_basins": 1252,
+    "largest_basin": 776,
+    "share_singletons": 0.694888178913738,
+    "human_same_basin": 0.05811841627315656,
+    "random_same_basin": 0.02972505325905404,
+    "ratio": 1.9551997356120498
+  }
+}

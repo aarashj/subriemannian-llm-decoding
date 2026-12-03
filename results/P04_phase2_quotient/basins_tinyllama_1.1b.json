@@ -1,0 +1,23 @@
+{
+  "model": "TinyLlama/TinyLlama_v1.1",
+  "slug": "tinyllama_1.1b",
+  "revision": "ff3c701f2424c7625fdefb9dd470f45ef18b02d6",
+  "generated_at_utc": "2026-11-04T23:48:47.990473+00:00",
+  "elapsed_sec": 309.1,
+  "T50": {
+    "n_basins": 1833,
+    "largest_basin": 2575,
+    "share_singletons": 0.9372613202400436,
+    "human_same_basin": 0.38757718852161277,
+    "random_same_basin": 0.23818049068341618,
+    "ratio": 1.6272415402685987
+  },
+  "last": {
+    "n_basins": 434,
+    "largest_basin": 2971,
+    "share_singletons": 0.7142857142857143,
+    "human_same_basin": 0.5027243007628042,
+    "random_same_basin": 0.3288158987027795,
+    "ratio": 1.5288929238096924
+  }
+}

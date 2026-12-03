@@ -1,0 +1,92 @@
+{
+  "generated_at_utc": "2026-11-05T17:31:35.766934+00:00",
+  "script": "scripts/p04_boundary_gated_steering.py",
+  "claim_id": "P04-E-C26",
+  "slug": "minicpm5_2b",
+  "model": "openbmb/MiniCPM5-2B",
+  "n_prompts": 100,
+  "alpha": 0.02,
+  "tau_delta": 0.4649394750595093,
+  "baseline": {
+    "H_mean": 1.8648929595947266,
+    "d12_mean": 1.935649037361145,
+    "tau_high": 0.7002,
+    "near_tie": 0.2676,
+    "fire_rate": 0.0
+  },
+  "modes": {
+    "dense": {
+      "mean_fire_rate": 1.0,
+      "asc": {
+        "H_mean": 2.0419414043426514,
+        "d12_mean": 1.6161730289459229,
+        "tau_high": 0.7652,
+        "near_tie": 0.2942,
+        "fire_rate": 1.0
+      },
+      "desc": {
+        "H_mean": 1.7369714975357056,
+        "d12_mean": 2.142982006072998,
+        "tau_high": 0.6524,
+        "near_tie": 0.255,
+        "fire_rate": 1.0
+      },
+      "spread_H_asc_minus_desc": 0.3049699068069458,
+      "spread_margin_desc_minus_asc": 0.5268089771270752,
+      "spread_tau_high_desc_minus_asc": -0.11280000000000001,
+      "efficiency_H_per_unit_fire": 0.3049699068069458,
+      "efficiency_margin_per_unit_fire": 0.5268089771270752,
+      "traj_div_from_base_asc": 1.0,
+      "traj_div_from_base_desc": 0.98
+    },
+    "boundary_gated": {
+      "mean_fire_rate": 0.25360000133514404,
+      "asc": {
+        "H_mean": 1.8618183135986328,
+        "d12_mean": 1.966396450996399,
+        "tau_high": 0.6946,
+        "near_tie": 0.2684,
+        "fire_rate": 0.2524000108242035
+      },
+      "desc": {
+        "H_mean": 1.878860592842102,
+        "d12_mean": 1.8948469161987305,
+        "tau_high": 0.7112,
+        "near_tie": 0.2716,
+        "fire_rate": 0.2547999918460846
+      },
+      "spread_H_asc_minus_desc": -0.01704227924346924,
+      "spread_margin_desc_minus_asc": -0.07154953479766846,
+      "spread_tau_high_desc_minus_asc": 0.01660000000000006,
+      "efficiency_H_per_unit_fire": -0.06720141622139458,
+      "efficiency_margin_per_unit_fire": -0.28213538809533545,
+      "traj_div_from_base_asc": 0.93,
+      "traj_div_from_base_desc": 0.91
+    },
+    "interior_anti_gated": {
+      "mean_fire_rate": 0.740200012922287,
+      "asc": {
+        "H_mean": 2.10823130607605,
+        "d12_mean": 1.5354411602020264,
+        "tau_high": 0.7864,
+        "near_tie": 0.2986,
+        "fire_rate": 0.7184000015258789
+      },
+      "desc": {
+        "H_mean": 1.7446199655532837,
+        "d12_mean": 2.1111342906951904,
+        "tau_high": 0.6614,
+        "near_tie": 0.2536,
+        "fire_rate": 0.7620000243186951
+      },
+      "spread_H_asc_minus_desc": 0.3636113405227661,
+      "spread_margin_desc_minus_asc": 0.5756931304931641,
+      "spread_tau_high_desc_minus_asc": -0.125,
+      "efficiency_H_per_unit_fire": 0.49123390188449156,
+      "efficiency_margin_per_unit_fire": 0.7777534726328161,
+      "traj_div_from_base_asc": 1.0,
+      "traj_div_from_base_desc": 0.96
+    }
+  },
+  "elapsed_sec": 191.6
+}

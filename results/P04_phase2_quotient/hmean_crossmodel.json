@@ -1,0 +1,65 @@
+{
+  "generated_at_utc": "2026-11-04T08:26:01.142475+00:00",
+  "script": "scripts/p04_crossmodel_hmean.py (merged parts)",
+  "status": "PRELIMINARY (hmean not hlast, K23); human pairs = validation score only; 7 independent families",
+  "seed": 20261103,
+  "results": {
+    "minicpm5_2b": {
+      "dim": 2048,
+      "mean_norm": 127.4073715209961,
+      "median_norm": 127.58499145507812,
+      "median_d_human": 39.08035659790039,
+      "median_d_random": 101.36920928955078,
+      "dominance_P_human_lt_random": 0.9966316104467872
+    },
+    "gpt2_medium": {
+      "dim": 1024,
+      "mean_norm": 233.32101440429688,
+      "median_norm": 235.65924072265625,
+      "median_d_human": 20.04743003845215,
+      "median_d_random": 39.1883430480957,
+      "dominance_P_human_lt_random": 0.7821286465775099
+    },
+    "mistral_7b": {
+      "dim": 4096,
+      "mean_norm": 208.66041564941406,
+      "median_norm": 206.53555297851562,
+      "median_d_human": 76.00071716308594,
+      "median_d_random": 189.62045288085938,
+      "dominance_P_human_lt_random": 0.9976565576627504
+    },
+    "pythia_2.8b": {
+      "dim": 2560,
+      "mean_norm": 70.00509643554688,
+      "median_norm": 70.21826171875,
+      "median_d_human": 22.125638961791992,
+      "median_d_random": 54.90755844116211,
+      "dominance_P_human_lt_random": 0.9985260952407677
+    },
+    "qwen2.5_7b": {
+      "dim": 3584,
+      "mean_norm": 257.7247314453125,
+      "median_norm": 259.37091064453125,
+      "median_d_human": 54.27510452270508,
+      "median_d_random": 148.2995147705078,
+      "dominance_P_human_lt_random": 0.9950060453248356
+    },
+    "smollm_1.7b": {
+      "dim": 2048,
+      "mean_norm": 34.96390914916992,
+      "median_norm": 34.82137680053711,
+      "median_d_human": 7.266196250915527,
+      "median_d_random": 19.525136947631836,
+      "dominance_P_human_lt_random": 0.9871168291126745
+    },
+    "tinyllama_1.1b": {
+      "dim": 2048,
+      "mean_norm": 55.83810043334961,
+      "median_norm": 56.342750549316406,
+      "median_d_human": 20.043045043945312,
+      "median_d_random": 36.2321891784668,
+      "dominance_P_human_lt_random": 0.9297570706889404
+    }
+  },
+  "n_models_independent": 7
+}

@@ -1,0 +1,25 @@
+{
+  "generated_at_utc": "2026-11-15T08:39:38.179802+00:00",
+  "script": "scripts/p04_hodge.py",
+  "slug": "tinyllama_1.1b",
+  "graph_symmetrization": "symmetric_union",
+  "spec": "Argon B4: L_w Phi = div_w f on symmetric-union k-NN graph over d_FR; R2_Hodge = b^T L^+ b / f^T W f; edge-flow shuffle null",
+  "n": 5344,
+  "k": 22,
+  "sigma": 1.012418508529663,
+  "n_edges": 100948,
+  "r2_hodge": 0.8958426750812429,
+  "null_shuffle": {
+    "mean": 0.05240676406990735,
+    "sd": 0.0010574001158994688,
+    "p99": 0.054986171106273574,
+    "n": 200
+  },
+  "expected_null_analytic": {
+    "mean": 0.05293814637238974,
+    "sd_approx": null,
+    "note": "E[R2]=(n-1)/m~0.055 (symmetric k=22); expected real 0.45-0.75"
+  },
+  "vorticity_omega12": null,
+  "elapsed_sec": 146.7
+}

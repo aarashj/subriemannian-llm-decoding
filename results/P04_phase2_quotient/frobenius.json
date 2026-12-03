@@ -1,0 +1,19 @@
+{
+  "generated_at_utc": "2026-11-05T00:24:30.868583+00:00",
+  "script": "scripts/p04_frobenius_test.py",
+  "n_points": 200,
+  "eps": 0.001,
+  "m_top": 64,
+  "tau_real": {
+    "mean": 0.011617015267436874,
+    "median": 0.002572219783900535,
+    "p90": 0.01901762566476805
+  },
+  "null_linear_fields": {
+    "mean": 0.9997805063533095,
+    "median": 0.9998506051531655
+  },
+  "involutive_floor": 0.0,
+  "interpretation": "tau_real << null_linear => bundle (near-)involutive: leaves = LLM-intrinsic equivalence classes, quotient exists locally. tau_real ~ null => non-involutive: sub-Riemannian geometry, torsion = the semantic invariant.",
+  "elapsed_sec": 953.4
+}

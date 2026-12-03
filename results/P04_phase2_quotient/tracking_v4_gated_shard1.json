@@ -1,0 +1,45 @@
+{
+  "generated_at_utc": "2026-11-05T16:33:25.974293+00:00",
+  "script": "scripts/p04_tracking_v4_gated.py",
+  "spec": "Argon Saeule 2.2: boundary-gated sparse steering - pulse only at Delta12 < 0.5",
+  "model": "openbmb/MiniCPM5-2B",
+  "revision": "f97400052a43d642bbc6e9975e2397e3ae6a6b52",
+  "n_prompts": 199,
+  "alpha": 0.02,
+  "delta_gate": 0.5,
+  "results": {
+    "ascend_always": {
+      "mean_H_final": 1.9128788709640503,
+      "mean_H_all": 2.1022486686706543,
+      "tau_high": 0.7885427135678392,
+      "mean_delta12": 1.5247021913528442,
+      "injection_fraction": 1.0,
+      "trajflip": 0.9899497487437185
+    },
+    "descend_always": {
+      "mean_H_final": 1.0141849517822266,
+      "mean_H_all": 1.7355434894561768,
+      "tau_high": 0.6512562814070352,
+      "mean_delta12": 2.1390585899353027,
+      "injection_fraction": 1.0,
+      "trajflip": 0.9849246231155779
+    },
+    "ascend_gated": {
+      "mean_H_final": 1.376880168914795,
+      "mean_H_all": 1.8690167665481567,
+      "tau_high": 0.6997989949748744,
+      "mean_delta12": 1.9326390027999878,
+      "injection_fraction": 0.2759799063205719,
+      "trajflip": 0.9698492462311558
+    },
+    "descend_gated": {
+      "mean_H_final": 1.320235252380371,
+      "mean_H_all": 1.8531829118728638,
+      "tau_high": 0.6924623115577889,
+      "mean_delta12": 1.9590396881103516,
+      "injection_fraction": 0.2698492407798767,
+      "trajflip": 0.9547738693467337
+    }
+  },
+  "elapsed_sec": 147.7
+}

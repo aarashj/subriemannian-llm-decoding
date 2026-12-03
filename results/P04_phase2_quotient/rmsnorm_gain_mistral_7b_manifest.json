@@ -1,0 +1,12 @@
+{
+  "generated_at_utc": "2026-11-05",
+  "source": "<HF_HOME>/hub/models--mistralai--Mistral-7B-v0.1/snapshots/27d67f1b5f57dc0953326b2601d68371d40ea8da",
+  "snapshot_revision": "27d67f1b5f57dc0953326b2601d68371d40ea8da",
+  "tensor": "model.norm.weight",
+  "shape": [
+    4096
+  ],
+  "variant_decision": "gain",
+  "kl_raw_median": 6.657182870799005,
+  "kl_gain_median": 6.505621385485483
+}

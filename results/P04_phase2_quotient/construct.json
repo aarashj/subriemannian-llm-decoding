@@ -1,0 +1,83 @@
+{
+  "generated_at_utc": "2026-11-03T20:46:03.153587+00:00",
+  "script": "scripts/p04_phase2_construct.py",
+  "prereg": "PREREG-P04-20261103",
+  "seed": 20261103,
+  "tau": 0.012538541108369827,
+  "tau_quantile": 0.95,
+  "n": 5344,
+  "n_edges": 13553524,
+  "k_star": 2,
+  "gate_ok": true,
+  "lambda_k": [
+    523.8616556256073,
+    617.9005756364137,
+    1247.443906465725
+  ],
+  "gap_at_k": 2.018842441085131,
+  "n7_null": {
+    "B": 20,
+    "max_gap_mean": 2.08643224406993,
+    "max_gap_sd": 0.0008592887496648238,
+    "z_gap_at_kstar": -78.65784698235981
+  },
+  "m_quotient_points": 5344,
+  "total_sec": 109.7,
+  "estimate_log": [
+    {
+      "id": "mem_S_topk",
+      "quantity": "sqrt(P) matrix 5344x3000 f32",
+      "derivation": "n*K*4 B",
+      "expected": 64128000,
+      "band_low": 32064000,
+      "band_high": 128256000,
+      "actual": 64128000,
+      "ratio": 1.0,
+      "lesson": ""
+    },
+    {
+      "id": "mem_dmat",
+      "quantity": "d_F full matrix 5344x5344 f32",
+      "derivation": "n*n*4 B",
+      "expected": 114233344,
+      "band_low": 57116672,
+      "band_high": 228466688,
+      "actual": 114233344,
+      "ratio": 1.0,
+      "lesson": ""
+    },
+    {
+      "id": "time_gram",
+      "quantity": "S @ S.T seconds",
+      "derivation": "2*n^2*K / (0.25*23.7e12)",
+      "expected": 0.028919833924050634,
+      "band_low": 0.05,
+      "band_high": 60.0,
+      "actual": null,
+      "ratio": null,
+      "lesson": ""
+    },
+    {
+      "id": "mem_cd",
+      "quantity": "C_d = X^T L X (2048x2048)",
+      "derivation": "d*d*8 B",
+      "expected": 33554432,
+      "band_low": 16777216,
+      "band_high": 67108864,
+      "actual": 33554432,
+      "ratio": 1.0,
+      "lesson": ""
+    },
+    {
+      "id": "time_eigh",
+      "quantity": "generalised eigh (2048, subset 200) seconds",
+      "derivation": "O(d^2*k) LAPACK",
+      "expected": 30.0,
+      "band_low": 5.0,
+      "band_high": 300.0,
+      "actual": null,
+      "ratio": null,
+      "lesson": ""
+    }
+  ]
+}

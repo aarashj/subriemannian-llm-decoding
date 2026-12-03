@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-11-05T20:49:10.756642+00:00",
+  "script": "scripts/p04_hodge.py",
+  "spec": "Argon B4: L_w Phi = div_w f on k-NN graph over d_FR; R2_Hodge = b^T L^+ b / f^T W f; edge-flow shuffle null",
+  "n": 5344,
+  "k": 22,
+  "sigma": 1.7832116484642029,
+  "n_edges": 55624,
+  "r2_hodge": 0.687399351314846,
+  "null_shuffle": {
+    "mean": 0.10160374846729157,
+    "sd": 0.002202156669704572,
+    "p99": 0.10628104051873827,
+    "n": 200
+  },
+  "expected_null_analytic": {
+    "mean": 0.09607363727887243,
+    "sd_approx": null,
+    "note": "E[R2]=2/kbar~0.0667, SD~0.0013 (Argon B4.4); expected real 0.45-0.75"
+  },
+  "vorticity_omega12": {
+    "varpi_rel_mean": NaN,
+    "varpi_rel_median": NaN,
+    "n": 0
+  },
+  "elapsed_sec": 170.5
+}

@@ -1,0 +1,34 @@
+{
+  "generated_at_utc": "2026-11-04T08:22:22.545398+00:00",
+  "script": "scripts/p04_crossmodel_hmean.py",
+  "status": "PRELIMINARY (hmean not hlast, K23); human pairs = validation score only; 7 independent families; 7 parallel worker processes",
+  "seed": 20261103,
+  "n_models_independent": 0,
+  "results": {
+    "qwen2.5_7b": {
+      "dim": 3584,
+      "mean_norm": 257.7247314453125,
+      "median_norm": 259.37091064453125,
+      "median_d_human": 54.27510452270508,
+      "median_d_random": 148.2995147705078,
+      "dominance_P_human_lt_random": 0.9950060453248356
+    },
+    "smollm_1.7b": {
+      "dim": 2048,
+      "mean_norm": 34.96390914916992,
+      "median_norm": 34.82137680053711,
+      "median_d_human": 7.266196250915527,
+      "median_d_random": 19.525136947631836,
+      "dominance_P_human_lt_random": 0.9871168291126745
+    },
+    "tinyllama_1.1b": {
+      "dim": 2048,
+      "mean_norm": 55.83810043334961,
+      "median_norm": 56.342750549316406,
+      "median_d_human": 20.043045043945312,
+      "median_d_random": 36.2321891784668,
+      "dominance_P_human_lt_random": 0.9297570706889404
+    }
+  },
+  "elapsed_sec": 3.8
+}

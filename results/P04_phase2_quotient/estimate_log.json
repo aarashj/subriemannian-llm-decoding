@@ -1,0 +1,45 @@
+{
+  "run": "p04_phase2_construct",
+  "estimates": [
+    {
+      "id": "mem_S_topk",
+      "quantity": "sqrt(P) matrix 5344x3000 f32",
+      "derivation": "n*K*4 B",
+      "expected": 64128000,
+      "band_low": 32064000,
+      "band_high": 128256000
+    },
+    {
+      "id": "mem_dmat",
+      "quantity": "d_F full matrix 5344x5344 f32",
+      "derivation": "n*n*4 B",
+      "expected": 114233344,
+      "band_low": 57116672,
+      "band_high": 228466688
+    },
+    {
+      "id": "time_gram",
+      "quantity": "S @ S.T seconds",
+      "derivation": "2*n^2*K / (0.25*23.7e12)",
+      "expected": 0.028919833924050634,
+      "band_low": 0.05,
+      "band_high": 60.0
+    },
+    {
+      "id": "mem_cd",
+      "quantity": "C_d = X^T L X (2048x2048)",
+      "derivation": "d*d*8 B",
+      "expected": 33554432,
+      "band_low": 16777216,
+      "band_high": 67108864
+    },
+    {
+      "id": "time_eigh",
+      "quantity": "generalised eigh (2048, subset 200) seconds",
+      "derivation": "O(d^2*k) LAPACK",
+      "expected": 30.0,
+      "band_low": 5.0,
+      "band_high": 300.0
+    }
+  ]
+}
